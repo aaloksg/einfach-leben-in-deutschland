@@ -2148,4 +2148,12 @@ export default {
     },
     ...enState.questions
   },
+  categories: {
+    general: 'General',
+    state: 'State-specific',
+    politics: 'Politics',
+    history: 'History',
+    society: 'People and Society',
+    jewishLife: 'Jewish Life and Antisemitism',
+  },
 }

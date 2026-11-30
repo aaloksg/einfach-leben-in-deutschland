@@ -21,7 +21,8 @@
           <template v-if="store.hasProgress">
             <v-divider class="my-4" />
             <div class="text-body-1 mb-4">
-              Fortschritt: {{ store.answeredQuestions.length }} von {{ store.totalQuestions }} beantwortet =
+              Fortschritt ({{ store.practiceStateName }}): {{ store.answeredQuestions.length }} von
+              {{ store.totalQuestions }} beantwortet =
               <span class="text-green font-weight-bold">{{ store.correctCount }} richtig</span>
               /
               <span class="text-red font-weight-bold">{{ store.wrongCount }} falsch</span>
@@ -44,22 +45,49 @@
             >
               Übersicht ansehen
             </v-btn>
-            <v-btn
-              block
-              color="error"
-              variant="outlined"
-              @click="confirmStartAfresh"
-            >
-              Neu beginnen
-            </v-btn>
+            <v-card variant="elevated">
+              <v-card-subtitle class="pt-3">Neu beginnen</v-card-subtitle>
+              <v-card-text>
+                <v-select
+                  v-model="selectedState"
+                  class="mb-3"
+                  density="comfortable"
+                  item-title="label"
+                  item-value="code"
+                  :items="store.stateOptions"
+                  label="Bundesland wählen"
+                  variant="outlined"
+                  hide-details
+                />
+                <v-btn
+                  block
+                  color="error"
+                  variant="outlined"
+                  @click="confirmStartAfresh"
+                >
+                  Start
+                </v-btn>
+              </v-card-text>
+            </v-card>
           </template>
 
           <template v-else>
+            <v-select
+              v-model="selectedState"
+              class="mb-3"
+              density="comfortable"
+              item-title="label"
+              item-value="code"
+              :items="store.stateOptions"
+              label="Bundesland wählen"
+              variant="outlined"
+              hide-details
+            />
             <v-btn
               block
               color="primary"
               size="large"
-              @click="continueTest"
+              @click="startTest"
             >
               Test beginnen
             </v-btn>
@@ -188,6 +216,11 @@ const targetLanguage = computed({
   set: (value: string) => store.setTargetLanguage(value)
 })
 
+const selectedState = computed({
+  get: () => store.selectedState,
+  set: (value: GermanStateCode) => store.setSelectedState(value)
+})
+
 const selectedMockState = computed({
   get: () => store.selectedMockState,
   set: (value: GermanStateCode) => store.setSelectedMockState(value)
@@ -195,6 +228,11 @@ const selectedMockState = computed({
 
 function continueTest() {
   router.push({ path: '/quiz', query: { q: store.firstUnansweredQuestionNumber() } })
+}
+
+function startTest() {
+  store.applySelectedState()
+  continueTest()
 }
 
 function goToOverview() {

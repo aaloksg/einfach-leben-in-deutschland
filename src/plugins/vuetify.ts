@@ -15,5 +15,11 @@ import 'vuetify/styles'
 export default createVuetify({
   theme: {
     defaultTheme: 'system',
+    // Generates warning-lighten-1/2 (used for the mock-test toolbar in quiz.vue)
+    variations: {
+      colors: ['warning'],
+      lighten: 2,
+      darken: 0,
+    },
   },
 })

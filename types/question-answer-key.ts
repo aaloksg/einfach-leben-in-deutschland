@@ -22,8 +22,11 @@ export type AnswerOption = {
   value: AnswerValue
   text: string
 }
+export type QuestionCategory = 'general' | 'state' | 'politics' | 'history' | 'society' | 'jewishLife'
+
 export type QuestionAnswerEntry = {
   questionNumber: number
+  categories: QuestionCategory[]
   question: string
   questionImage?: string
   answer: AnswerValue | null

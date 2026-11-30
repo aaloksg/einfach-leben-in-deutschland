@@ -6,6 +6,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
   "questions": [
     {
       "questionNumber": 1,
+      "categories": ["general", "politics"],
       "question": "In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil ...",
       "answer": "d",
       "answerOptions": {
@@ -29,6 +30,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 2,
+      "categories": ["general", "politics"],
       "question": "In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am ...",
       "answer": "b",
       "answerOptions": {
@@ -52,6 +54,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 3,
+      "categories": ["general", "politics"],
       "question": "Deutschland ist ein Rechtsstaat. Was ist damit gemeint?",
       "answer": "a",
       "answerOptions": {
@@ -75,6 +78,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 4,
+      "categories": ["general", "politics"],
       "question": "Welches Recht gehört zu den Grundrechten in Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -98,6 +102,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 5,
+      "categories": ["general", "politics"],
       "question": "Wahlen in Deutschland sind frei. Was bedeutet das?",
       "answer": "c",
       "answerOptions": {
@@ -121,6 +126,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 6,
+      "categories": ["general", "politics"],
       "question": "Wie heißt die deutsche Verfassung?",
       "answer": "d",
       "answerOptions": {
@@ -144,6 +150,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 7,
+      "categories": ["general", "politics"],
       "question": "Welches Recht gehört zu den Grundrechten, die nach der deutschen Verfassung garantiert werden? Das Recht auf ...",
       "answer": "a",
       "answerOptions": {
@@ -167,6 +174,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 8,
+      "categories": ["general", "politics"],
       "question": "Was steht nicht im Grundgesetz von Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -190,6 +198,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 9,
+      "categories": ["general", "politics"],
       "question": "Welches Grundrecht gilt in Deutschland nur für Ausländerinnen/Ausländer? Das Grundrecht auf ...",
       "answer": "c",
       "answerOptions": {
@@ -213,6 +222,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 10,
+      "categories": ["general", "politics"],
       "question": "Was ist mit dem deutschen Grundgesetz vereinbar?",
       "answer": "d",
       "answerOptions": {
@@ -236,6 +246,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 11,
+      "categories": ["general", "politics"],
       "question": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
       "answer": "a",
       "answerOptions": {
@@ -259,6 +270,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 12,
+      "categories": ["general", "politics"],
       "question": "Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?",
       "answer": "c",
       "answerOptions": {
@@ -282,6 +294,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 13,
+      "categories": ["general", "politics"],
       "question": "Im Parlament steht der Begriff \"Opposition\" für ...",
       "answer": "d",
       "answerOptions": {
@@ -305,6 +318,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 14,
+      "categories": ["general", "politics"],
       "question": "Meinungsfreiheit in Deutschland heißt, dass ich ...",
       "answer": "b",
       "answerOptions": {
@@ -328,6 +342,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 15,
+      "categories": ["general", "politics"],
       "question": "Was verbietet das deutsche Grundgesetz?",
       "answer": "b",
       "answerOptions": {
@@ -351,6 +366,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 16,
+      "categories": ["general", "politics"],
       "question": "Wann ist die Meinungsfreiheit in Deutschland eingeschränkt?",
       "answer": "a",
       "answerOptions": {
@@ -374,6 +390,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 17,
+      "categories": ["general", "politics"],
       "question": "Die deutschen Gesetze verbieten ...",
       "answer": "d",
       "answerOptions": {
@@ -397,6 +414,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 18,
+      "categories": ["general", "politics"],
       "question": "Welches Grundrecht ist in Artikel 1 des Grundgesetzes der Bundesrepublik Deutschland garantiert?",
       "answer": "a",
       "answerOptions": {
@@ -420,6 +438,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 19,
+      "categories": ["general", "politics"],
       "question": "Was versteht man unter dem Recht der \"Freizügigkeit\" in Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -443,6 +462,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 20,
+      "categories": ["general", "politics"],
       "question": "Eine Partei in Deutschland verfolgt das Ziel, eine Diktatur zu errichten. Sie ist dann ...",
       "answer": "d",
       "answerOptions": {
@@ -466,6 +486,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 21,
+      "categories": ["general", "politics"],
       "question": "Welches ist das Wappen der Bundesrepublik Deutschland?",
       "questionImage": "21.png",
       "answer": "a",
@@ -490,6 +511,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 22,
+      "categories": ["general", "politics"],
       "question": "Was für eine Staatsform hat Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -513,6 +535,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 23,
+      "categories": ["general", "politics"],
       "question": "In Deutschland sind die meisten Erwerbstätigen ...",
       "answer": "d",
       "answerOptions": {
@@ -536,6 +559,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 24,
+      "categories": ["general", "politics"],
       "question": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -559,6 +583,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 25,
+      "categories": ["general", "politics"],
       "question": "Was ist kein Bundesland der Bundesrepublik Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -582,6 +607,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 26,
+      "categories": ["general", "politics"],
       "question": "Deutschland ist ...",
       "answer": "b",
       "answerOptions": {
@@ -605,6 +631,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 27,
+      "categories": ["general", "politics"],
       "question": "Deutschland ist ...",
       "answer": "b",
       "answerOptions": {
@@ -628,6 +655,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 28,
+      "categories": ["general", "politics"],
       "question": "Wer wählt in Deutschland die Abgeordneten zum Bundestag?",
       "answer": "c",
       "answerOptions": {
@@ -651,6 +679,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 29,
+      "categories": ["general", "politics"],
       "question": "Welches Tier ist das Wappentier der Bundesrepublik Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -674,6 +703,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 30,
+      "categories": ["general", "politics"],
       "question": "Was ist kein Merkmal unserer Demokratie?",
       "answer": "b",
       "answerOptions": {
@@ -697,6 +727,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 31,
+      "categories": ["general", "politics"],
       "question": "Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland ...",
       "answer": "b",
       "answerOptions": {
@@ -720,6 +751,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 32,
+      "categories": ["general", "politics"],
       "question": "Was ist keine staatliche Gewalt in Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -743,6 +775,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 33,
+      "categories": ["general", "politics"],
       "question": "Welche Aussage ist richtig? In Deutschland ...",
       "answer": "a",
       "answerOptions": {
@@ -766,6 +799,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 34,
+      "categories": ["general", "politics"],
       "question": "Was ist Deutschland nicht?",
       "answer": "c",
       "answerOptions": {
@@ -789,6 +823,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 35,
+      "categories": ["general", "politics"],
       "question": "Womit finanziert der deutsche Staat die Sozialversicherung?",
       "answer": "b",
       "answerOptions": {
@@ -812,6 +847,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 36,
+      "categories": ["general", "politics"],
       "question": "Welche Maßnahme schafft in Deutschland soziale Sicherheit?",
       "answer": "a",
       "answerOptions": {
@@ -835,6 +871,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 37,
+      "categories": ["general", "politics"],
       "question": "Wie werden die Regierungschefinnen/Regierungschefs der meisten Bundesländer in Deutschland genannt?",
       "answer": "d",
       "answerOptions": {
@@ -858,6 +895,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 38,
+      "categories": ["general", "politics"],
       "question": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer ...",
       "answer": "b",
       "answerOptions": {
@@ -881,6 +919,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 39,
+      "categories": ["general", "politics"],
       "question": "Was hat jedes deutsche Bundesland?",
       "answer": "d",
       "answerOptions": {
@@ -904,6 +943,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 40,
+      "categories": ["general", "politics"],
       "question": "Mit welchen Worten beginnt die deutsche Nationalhymne?",
       "answer": "b",
       "answerOptions": {
@@ -927,6 +967,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 41,
+      "categories": ["general", "politics"],
       "question": "Warum gibt es in einer Demokratie mehr als eine Partei?",
       "answer": "a",
       "answerOptions": {
@@ -950,6 +991,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 42,
+      "categories": ["general", "politics"],
       "question": "Wer beschließt in Deutschland ein neues Gesetz?",
       "answer": "b",
       "answerOptions": {
@@ -973,6 +1015,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 43,
+      "categories": ["general", "politics"],
       "question": "Wann kann in Deutschland eine Partei verboten werden?",
       "answer": "b",
       "answerOptions": {
@@ -996,6 +1039,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 44,
+      "categories": ["general", "politics"],
       "question": "Wen kann man als Bürgerin/Bürger in Deutschland nicht direkt wählen?",
       "answer": "b",
       "answerOptions": {
@@ -1019,6 +1063,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 45,
+      "categories": ["general", "politics"],
       "question": "Zu welcher Versicherung gehört die Pflegeversicherung?",
       "answer": "a",
       "answerOptions": {
@@ -1042,6 +1087,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 46,
+      "categories": ["general", "politics"],
       "question": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört dazu?",
       "answer": "a",
       "answerOptions": {
@@ -1065,6 +1111,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 47,
+      "categories": ["general", "politics"],
       "question": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?",
       "answer": "a",
       "answerOptions": {
@@ -1088,6 +1135,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 48,
+      "categories": ["general", "politics"],
       "question": "Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?",
       "answer": "c",
       "answerOptions": {
@@ -1111,6 +1159,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 49,
+      "categories": ["general", "politics"],
       "question": "Wer bestimmt in Deutschland die Schulpolitik?",
       "answer": "b",
       "answerOptions": {
@@ -1134,6 +1183,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 50,
+      "categories": ["general", "politics"],
       "question": "Die Wirtschaftsform in Deutschland nennt man ...",
       "answer": "b",
       "answerOptions": {
@@ -1157,6 +1207,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 51,
+      "categories": ["general", "politics"],
       "question": "Zu einem demokratischen Rechtsstaat gehört es nicht, dass ...",
       "answer": "c",
       "answerOptions": {
@@ -1180,6 +1231,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 52,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet \"Volkssouveränität\"? Alle Staatsgewalt geht vom ...",
       "answer": "a",
       "answerOptions": {
@@ -1203,6 +1255,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 53,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet \"Rechtsstaat\" in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1226,6 +1279,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 54,
+      "categories": ["general", "politics"],
       "question": "Was ist keine staatliche Gewalt in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1249,6 +1303,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 55,
+      "categories": ["general", "politics"],
       "question": "Was zeigt dieses Bild?",
       "questionImage": "55.png",
       "answer": "a",
@@ -1273,6 +1328,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 56,
+      "categories": ["general", "politics"],
       "question": "Welches Amt gehört in Deutschland zur Gemeindeverwaltung?",
       "answer": "b",
       "answerOptions": {
@@ -1296,6 +1352,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 57,
+      "categories": ["general", "politics"],
       "question": "Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?",
       "answer": "d",
       "answerOptions": {
@@ -1319,6 +1376,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 58,
+      "categories": ["general", "politics"],
       "question": "Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?",
       "answer": "b",
       "answerOptions": {
@@ -1342,6 +1400,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 59,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?",
       "answer": "d",
       "answerOptions": {
@@ -1365,6 +1424,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 60,
+      "categories": ["general", "politics"],
       "question": "In Deutschland gehören der Bundestag und der Bundesrat zur ...",
       "answer": "b",
       "answerOptions": {
@@ -1388,6 +1448,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 61,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet \"Volkssouveränität\"?",
       "answer": "d",
       "answerOptions": {
@@ -1411,6 +1472,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 62,
+      "categories": ["general", "politics"],
       "question": "Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das ...",
       "answer": "b",
       "answerOptions": {
@@ -1434,6 +1496,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 63,
+      "categories": ["general", "politics"],
       "question": "Was gehört in Deutschland nicht zur Exekutive?",
       "answer": "b",
       "answerOptions": {
@@ -1457,6 +1520,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 64,
+      "categories": ["general", "politics"],
       "question": "Die Bundesrepublik Deutschland ist heute gegliedert in ...",
       "answer": "d",
       "answerOptions": {
@@ -1480,6 +1544,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 65,
+      "categories": ["general", "politics"],
       "question": "Es gehört nicht zu den Aufgaben des Deutschen Bundestages, ...",
       "answer": "d",
       "answerOptions": {
@@ -1503,6 +1568,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 66,
+      "categories": ["general", "jewishLife"],
       "question": "Welche Städte haben die größten jüdischen Gemeinden in Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -1526,6 +1592,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 67,
+      "categories": ["general", "politics"],
       "question": "Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?",
       "answer": "d",
       "answerOptions": {
@@ -1549,6 +1616,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 68,
+      "categories": ["general", "politics"],
       "question": "Warum kontrolliert der Staat in Deutschland das Schulwesen?",
       "answer": "d",
       "answerOptions": {
@@ -1572,6 +1640,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 69,
+      "categories": ["general", "politics"],
       "question": "Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe?",
       "answer": "c",
       "answerOptions": {
@@ -1595,6 +1664,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 70,
+      "categories": ["general", "politics"],
       "question": "Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?",
       "questionImage": "70.png",
       "answer": "d",
@@ -1619,6 +1689,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 71,
+      "categories": ["general", "politics"],
       "question": "Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er ...",
       "answer": "d",
       "answerOptions": {
@@ -1642,6 +1713,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 72,
+      "categories": ["general", "politics"],
       "question": "Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1665,6 +1737,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 73,
+      "categories": ["general", "politics"],
       "question": "Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit ...",
       "answer": "a",
       "answerOptions": {
@@ -1688,6 +1761,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 74,
+      "categories": ["general", "politics"],
       "question": "Wie heißt das Parlament für ganz Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -1711,6 +1785,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 75,
+      "categories": ["general", "politics"],
       "question": "Wie heißt Deutschlands heutiges Staatsoberhaupt?",
       "answer": "a",
       "answerOptions": {
@@ -1734,6 +1809,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 76,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet die Abkürzung CDU in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1757,6 +1833,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 77,
+      "categories": ["general", "politics"],
       "question": "Was ist die Bundeswehr?",
       "answer": "d",
       "answerOptions": {
@@ -1780,6 +1857,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 78,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet die Abkürzung SPD?",
       "answer": "c",
       "answerOptions": {
@@ -1803,6 +1881,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 79,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet die Abkürzung FDP in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1826,6 +1905,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 80,
+      "categories": ["general", "politics"],
       "question": "Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?",
       "answer": "c",
       "answerOptions": {
@@ -1849,6 +1929,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 81,
+      "categories": ["general", "politics"],
       "question": "Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -1872,6 +1953,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 82,
+      "categories": ["general", "politics"],
       "question": "Wer leitet das deutsche Bundeskabinett?",
       "answer": "d",
       "answerOptions": {
@@ -1895,6 +1977,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 83,
+      "categories": ["general", "politics"],
       "question": "Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?",
       "answer": "c",
       "answerOptions": {
@@ -1918,6 +2001,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 84,
+      "categories": ["general", "politics"],
       "question": "Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er ...",
       "answer": "c",
       "answerOptions": {
@@ -1941,6 +2025,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 85,
+      "categories": ["general", "politics"],
       "question": "Wer bildet den deutschen Bundesrat?",
       "answer": "c",
       "answerOptions": {
@@ -1964,6 +2049,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 86,
+      "categories": ["general", "politics"],
       "question": "Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?",
       "answer": "a",
       "answerOptions": {
@@ -1987,6 +2073,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 87,
+      "categories": ["general", "politics"],
       "question": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -2010,6 +2097,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 88,
+      "categories": ["general", "politics"],
       "question": "Die parlamentarische Opposition im Deutschen Bundestag ...",
       "answer": "a",
       "answerOptions": {
@@ -2033,6 +2121,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 89,
+      "categories": ["general", "politics"],
       "question": "Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?",
       "answer": "c",
       "answerOptions": {
@@ -2056,6 +2145,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 90,
+      "categories": ["general", "politics"],
       "question": "Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch ...",
       "answer": "a",
       "answerOptions": {
@@ -2079,6 +2169,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 91,
+      "categories": ["general", "politics"],
       "question": "In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird ...",
       "answer": "c",
       "answerOptions": {
@@ -2102,6 +2193,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 92,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet die Abkürzung CSU in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -2125,6 +2217,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 93,
+      "categories": ["general", "politics"],
       "question": "Je mehr \"Zweitstimmen\" eine Partei bei einer Bundestagswahl bekommt, desto ...",
       "answer": "d",
       "answerOptions": {
@@ -2148,6 +2241,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 94,
+      "categories": ["general", "politics"],
       "question": "Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?",
       "answer": "b",
       "answerOptions": {
@@ -2171,6 +2265,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 95,
+      "categories": ["general", "politics"],
       "question": "Was gilt für die meisten Kinder in Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -2194,6 +2289,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 96,
+      "categories": ["general", "politics", "history", "jewishLife"],
       "question": "Wie kann jemand, der den Holocaust leugnet, bestraft werden?",
       "answer": "d",
       "answerOptions": {
@@ -2217,6 +2313,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 97,
+      "categories": ["general", "politics"],
       "question": "Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist?",
       "answer": "a",
       "answerOptions": {
@@ -2240,6 +2337,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 98,
+      "categories": ["general", "politics"],
       "question": "Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, ...",
       "answer": "b",
       "answerOptions": {
@@ -2263,6 +2361,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 99,
+      "categories": ["general", "politics"],
       "question": "Wer bezahlt in Deutschland die Sozialversicherungen?",
       "answer": "a",
       "answerOptions": {
@@ -2286,6 +2385,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 100,
+      "categories": ["general", "politics"],
       "question": "Was gehört nicht zur gesetzlichen Sozialversicherung?",
       "answer": "a",
       "answerOptions": {
@@ -2309,6 +2409,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 101,
+      "categories": ["general", "politics"],
       "question": "Gewerkschaften sind Interessenverbände der ...",
       "answer": "b",
       "answerOptions": {
@@ -2332,6 +2433,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 102,
+      "categories": ["general", "politics"],
       "question": "Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem, wirtschaftlichem, kulturellem, geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem ...",
       "answer": "a",
       "answerOptions": {
@@ -2355,6 +2457,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 103,
+      "categories": ["general", "politics"],
       "question": "Was wird in Deutschland als \"Ampelkoalition\" bezeichnet? Die Zusammenarbeit ...",
       "answer": "b",
       "answerOptions": {
@@ -2378,6 +2481,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 104,
+      "categories": ["general", "politics"],
       "question": "Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung sein?",
       "answer": "d",
       "answerOptions": {
@@ -2401,6 +2505,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 105,
+      "categories": ["general", "politics"],
       "question": "Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -2424,6 +2529,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 106,
+      "categories": ["general", "politics"],
       "question": "In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?",
       "answer": "d",
       "answerOptions": {
@@ -2447,6 +2553,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 107,
+      "categories": ["general", "politics"],
       "question": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
       "answer": "b",
       "answerOptions": {
@@ -2470,6 +2577,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 108,
+      "categories": ["general", "politics"],
       "question": "Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der ...",
       "answer": "b",
       "answerOptions": {
@@ -2493,6 +2601,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 109,
+      "categories": ["general", "politics"],
       "question": "Wie oft gibt es normalerweise Bundestagswahlen in Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -2516,6 +2625,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 110,
+      "categories": ["general", "politics"],
       "question": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
       "answer": "c",
       "answerOptions": {
@@ -2539,6 +2649,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 111,
+      "categories": ["general", "politics", "jewishLife"],
       "question": "Welche Handlungen mit Bezug auf den Staat Israel sind in Deutschland verboten?",
       "answer": "d",
       "answerOptions": {
@@ -2562,6 +2673,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 112,
+      "categories": ["general", "politics"],
       "question": "Die Wahlen in Deutschland sind ...",
       "answer": "b",
       "answerOptions": {
@@ -2585,6 +2697,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 113,
+      "categories": ["general", "politics"],
       "question": "Wahlen in Deutschland gewinnt die Partei, die ...",
       "answer": "a",
       "answerOptions": {
@@ -2608,6 +2721,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 114,
+      "categories": ["general", "politics"],
       "question": "An demokratischen Wahlen in Deutschland teilzunehmen ist ...",
       "answer": "b",
       "answerOptions": {
@@ -2631,6 +2745,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 115,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet \"aktives Wahlrecht\" in Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -2654,6 +2769,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 116,
+      "categories": ["general", "politics"],
       "question": "Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das ...",
       "answer": "d",
       "answerOptions": {
@@ -2677,6 +2793,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 117,
+      "categories": ["general", "politics"],
       "question": "Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?",
       "answer": "c",
       "answerOptions": {
@@ -2700,6 +2817,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 118,
+      "categories": ["general", "jewishLife"],
       "question": "Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?",
       "answer": "d",
       "answerOptions": {
@@ -2723,6 +2841,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 119,
+      "categories": ["general", "politics"],
       "question": "Wahlen in Deutschland sind frei. Was bedeutet das?",
       "answer": "c",
       "answerOptions": {
@@ -2746,6 +2865,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 120,
+      "categories": ["general", "politics"],
       "question": "Das Wahlsystem in Deutschland ist ein ...",
       "answer": "c",
       "answerOptions": {
@@ -2769,6 +2889,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 121,
+      "categories": ["general", "politics"],
       "question": "Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt ...",
       "answer": "a",
       "answerOptions": {
@@ -2792,6 +2913,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 122,
+      "categories": ["general", "politics"],
       "question": "Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind ...",
       "answer": "a",
       "answerOptions": {
@@ -2815,6 +2937,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 123,
+      "categories": ["general", "politics"],
       "question": "Was ist in Deutschland die \"5%-Hürde\"?",
       "answer": "c",
       "answerOptions": {
@@ -2838,6 +2961,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 124,
+      "categories": ["general", "politics"],
       "question": "Die Bundestagswahl in Deutschland ist die Wahl ...",
       "answer": "c",
       "answerOptions": {
@@ -2861,6 +2985,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 125,
+      "categories": ["general", "politics"],
       "question": "In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, ...",
       "answer": "b",
       "answerOptions": {
@@ -2884,6 +3009,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 126,
+      "categories": ["general", "politics"],
       "question": "Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?",
       "answer": "a",
       "answerOptions": {
@@ -2907,6 +3033,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 127,
+      "categories": ["general", "politics"],
       "question": "Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil ...",
       "answer": "c",
       "answerOptions": {
@@ -2930,6 +3057,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 128,
+      "categories": ["general", "politics"],
       "question": "Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man ...",
       "answer": "a",
       "answerOptions": {
@@ -2953,6 +3081,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 129,
+      "categories": ["general", "politics"],
       "question": "Vom Volk gewählt wird in Deutschland ...",
       "answer": "c",
       "answerOptions": {
@@ -2976,6 +3105,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 130,
+      "categories": ["general", "politics"],
       "question": "Welcher Stimmzettel wäre bei einer Bundestagswahl gültig? In Anlehnung an Bundeswahlordnung (BWO), Anlage 26",
       "questionImage": "130.png",
       "answer": "a",
@@ -3000,6 +3130,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 131,
+      "categories": ["general", "politics"],
       "question": "In Deutschland ist eine Bürgermeisterin/ein Bürgermeister ...",
       "answer": "c",
       "answerOptions": {
@@ -3023,6 +3154,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 132,
+      "categories": ["general", "politics"],
       "question": "Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?",
       "answer": "b",
       "answerOptions": {
@@ -3046,6 +3178,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 133,
+      "categories": ["general", "politics"],
       "question": "Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?",
       "answer": "b",
       "answerOptions": {
@@ -3069,6 +3202,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 134,
+      "categories": ["general", "politics"],
       "question": "Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren. Was können Sie machen, um die Buslinie zu erhalten?",
       "answer": "a",
       "answerOptions": {
@@ -3092,6 +3226,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 135,
+      "categories": ["general", "politics"],
       "question": "Wen vertreten die Gewerkschaften in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -3115,6 +3250,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 136,
+      "categories": ["general", "politics"],
       "question": "Sie gehen in Deutschland zum Arbeitsgericht bei ...",
       "answer": "b",
       "answerOptions": {
@@ -3138,6 +3274,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 137,
+      "categories": ["general", "politics"],
       "question": "Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?",
       "answer": "c",
       "answerOptions": {
@@ -3161,6 +3298,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 138,
+      "categories": ["general", "politics"],
       "question": "Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?",
       "answer": "c",
       "answerOptions": {
@@ -3184,6 +3322,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 139,
+      "categories": ["general", "politics"],
       "question": "Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand ...",
       "answer": "b",
       "answerOptions": {
@@ -3207,6 +3346,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 140,
+      "categories": ["general", "politics"],
       "question": "Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er ...",
       "answer": "a",
       "answerOptions": {
@@ -3230,6 +3370,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 141,
+      "categories": ["general", "politics"],
       "question": "Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?",
       "answer": "a",
       "answerOptions": {
@@ -3253,6 +3394,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 142,
+      "categories": ["general", "politics"],
       "question": "Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter ...",
       "answer": "b",
       "answerOptions": {
@@ -3276,6 +3418,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 143,
+      "categories": ["general", "politics"],
       "question": "Eine Richterin/ein Richter in Deutschland gehört zur ...",
       "answer": "a",
       "answerOptions": {
@@ -3299,6 +3442,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 144,
+      "categories": ["general", "politics"],
       "question": "Eine Richterin/ein Richter gehört in Deutschland zur ...",
       "answer": "b",
       "answerOptions": {
@@ -3322,6 +3466,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 145,
+      "categories": ["general", "politics"],
       "question": "In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die ...",
       "answer": "a",
       "answerOptions": {
@@ -3345,6 +3490,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 146,
+      "categories": ["general", "politics"],
       "question": "Wie nennt man in Deutschland ein Verfahren vor einem Gericht?",
       "answer": "d",
       "answerOptions": {
@@ -3368,6 +3514,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 147,
+      "categories": ["general", "politics"],
       "question": "Was ist die Arbeit einer Richterin/eines Richters in Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -3391,6 +3538,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 148,
+      "categories": ["general", "politics"],
       "question": "Was ist eine Aufgabe der Polizei in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -3414,6 +3562,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 149,
+      "categories": ["general", "society", "jewishLife"],
       "question": "Was ist ein Beispiel für antisemitisches Verhalten?",
       "answer": "c",
       "answerOptions": {
@@ -3437,6 +3586,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 150,
+      "categories": ["general", "politics"],
       "question": "Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist ...",
       "answer": "b",
       "answerOptions": {
@@ -3460,6 +3610,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 151,
+      "categories": ["general", "history"],
       "question": "Wer baute die Mauer in Berlin?",
       "answer": "b",
       "answerOptions": {
@@ -3483,6 +3634,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 152,
+      "categories": ["general", "history"],
       "question": "Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?",
       "answer": "c",
       "answerOptions": {
@@ -3506,6 +3658,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 153,
+      "categories": ["general", "history"],
       "question": "Was war am 8. Mai 1945?",
       "answer": "d",
       "answerOptions": {
@@ -3529,6 +3682,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 154,
+      "categories": ["general", "history"],
       "question": "Wann war der Zweite Weltkrieg zu Ende?",
       "answer": "b",
       "answerOptions": {
@@ -3552,6 +3706,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 155,
+      "categories": ["general", "history"],
       "question": "Wann waren die Nationalsozialisten in Deutschland an der Macht?",
       "answer": "c",
       "answerOptions": {
@@ -3575,6 +3730,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 156,
+      "categories": ["general", "history"],
       "question": "In welchem Jahr wurde Hitler Reichskanzler?",
       "answer": "c",
       "answerOptions": {
@@ -3598,6 +3754,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 157,
+      "categories": ["general", "history"],
       "question": "Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland ...",
       "answer": "a",
       "answerOptions": {
@@ -3621,6 +3778,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 158,
+      "categories": ["general", "history"],
       "question": "Das \"Dritte Reich\" war eine ...",
       "answer": "a",
       "answerOptions": {
@@ -3644,6 +3802,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 159,
+      "categories": ["general", "history"],
       "question": "Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus?",
       "answer": "a",
       "answerOptions": {
@@ -3667,6 +3826,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 160,
+      "categories": ["general", "history"],
       "question": "Welcher Krieg dauerte von 1939 bis 1945?",
       "answer": "b",
       "answerOptions": {
@@ -3690,6 +3850,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 161,
+      "categories": ["general", "history"],
       "question": "Was kennzeichnete den NS-Staat? Eine Politik ...",
       "answer": "a",
       "answerOptions": {
@@ -3713,6 +3874,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 162,
+      "categories": ["general", "history"],
       "question": "Claus Schenk Graf von Stauffenberg wurde bekannt durch ...",
       "answer": "d",
       "answerOptions": {
@@ -3736,6 +3898,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 163,
+      "categories": ["general", "history", "jewishLife"],
       "question": "In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -3759,6 +3922,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 164,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Was passierte am 9. November 1938 in Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -3782,6 +3946,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 165,
+      "categories": ["general", "history"],
       "question": "Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -3805,6 +3970,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 166,
+      "categories": ["general", "history"],
       "question": "Bei welchen Demonstrationen in Deutschland riefen die Menschen \"Wir sind das Volk\"?",
       "answer": "d",
       "answerOptions": {
@@ -3828,6 +3994,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 167,
+      "categories": ["general", "history"],
       "question": "Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als \"Alliierte Besatzungsmächte\" bezeichnet?",
       "answer": "d",
       "answerOptions": {
@@ -3851,6 +4018,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 168,
+      "categories": ["general", "history"],
       "question": "Welches Land war keine \"Alliierte Besatzungsmacht\" in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -3874,6 +4042,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 169,
+      "categories": ["general", "history"],
       "question": "Wann wurde die Bundesrepublik Deutschland gegründet?",
       "answer": "c",
       "answerOptions": {
@@ -3897,6 +4066,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 170,
+      "categories": ["general", "history"],
       "question": "Was gab es während der Zeit des Nationalsozialismus in Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -3920,6 +4090,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 171,
+      "categories": ["general", "politics"],
       "question": "Soziale Marktwirtschaft bedeutet, die Wirtschaft ...",
       "answer": "d",
       "answerOptions": {
@@ -3943,6 +4114,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 172,
+      "categories": ["general", "history"],
       "question": "In welcher Besatzungszone wurde die DDR gegründet? In der ...",
       "answer": "d",
       "answerOptions": {
@@ -3966,6 +4138,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 173,
+      "categories": ["general", "history"],
       "question": "Die Bundesrepublik Deutschland ist ein Gründungsmitglied ...",
       "answer": "c",
       "answerOptions": {
@@ -3989,6 +4162,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 174,
+      "categories": ["general", "history"],
       "question": "Wann wurde die DDR gegründet?",
       "answer": "b",
       "answerOptions": {
@@ -4012,6 +4186,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 175,
+      "categories": ["general", "history"],
       "question": "Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?",
       "answer": "b",
       "answerOptions": {
@@ -4035,6 +4210,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 176,
+      "categories": ["general", "history"],
       "question": "Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?",
       "questionImage": "176.png",
       "answer": "c",
@@ -4059,6 +4235,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 177,
+      "categories": ["general", "history"],
       "question": "Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?",
       "answer": "b",
       "answerOptions": {
@@ -4082,6 +4259,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 178,
+      "categories": ["general", "history"],
       "question": "Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?",
       "answer": "d",
       "answerOptions": {
@@ -4105,6 +4283,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 179,
+      "categories": ["general", "history"],
       "question": "Wie endete der Zweite Weltkrieg in Europa offiziell?",
       "answer": "b",
       "answerOptions": {
@@ -4128,6 +4307,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 180,
+      "categories": ["general", "history"],
       "question": "Der erste Bundeskanzler der Bundesrepublik Deutschland war ...",
       "answer": "c",
       "answerOptions": {
@@ -4151,6 +4331,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 181,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken?",
       "questionImage": "181.png",
       "answer": "b",
@@ -4175,6 +4356,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 182,
+      "categories": ["general", "jewishLife"],
       "question": "Wie heißt das jüdische Gebetshaus?",
       "answer": "c",
       "answerOptions": {
@@ -4198,6 +4380,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 183,
+      "categories": ["general", "history"],
       "question": "Wann war in der Bundesrepublik Deutschland das \"Wirtschaftswunder\"?",
       "answer": "b",
       "answerOptions": {
@@ -4221,6 +4404,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 184,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?",
       "answer": "a",
       "answerOptions": {
@@ -4244,6 +4428,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 185,
+      "categories": ["general", "history"],
       "question": "Wofür stand der Ausdruck \"Eiserner Vorhang\"? Für die Abschottung ...",
       "answer": "a",
       "answerOptions": {
@@ -4267,6 +4452,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 186,
+      "categories": ["general", "history"],
       "question": "Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?",
       "answer": "b",
       "answerOptions": {
@@ -4290,6 +4476,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 187,
+      "categories": ["general", "history"],
       "question": "Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?",
       "questionImage": "187.png",
       "answer": "d",
@@ -4314,6 +4501,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 188,
+      "categories": ["general", "history"],
       "question": "In welchem Jahr wurde die Mauer in Berlin gebaut?",
       "answer": "d",
       "answerOptions": {
@@ -4337,6 +4525,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 189,
+      "categories": ["general", "history"],
       "question": "Wann baute die DDR die Mauer in Berlin?",
       "answer": "c",
       "answerOptions": {
@@ -4360,6 +4549,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 190,
+      "categories": ["general", "history"],
       "question": "Was bedeutet die Abkürzung DDR?",
       "answer": "d",
       "answerOptions": {
@@ -4383,6 +4573,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 191,
+      "categories": ["general", "history"],
       "question": "Wann wurde die Mauer in Berlin für alle geöffnet?",
       "answer": "b",
       "answerOptions": {
@@ -4406,6 +4597,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 192,
+      "categories": ["general", "history"],
       "question": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
       "answer": "a",
       "answerOptions": {
@@ -4429,6 +4621,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 193,
+      "categories": ["general", "history"],
       "question": "Von 1961 bis 1989 war Berlin ...",
       "answer": "c",
       "answerOptions": {
@@ -4452,6 +4645,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 194,
+      "categories": ["general", "history"],
       "question": "Am 3. Oktober feiert man in Deutschland den Tag der Deutschen ...",
       "answer": "a",
       "answerOptions": {
@@ -4475,6 +4669,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 195,
+      "categories": ["general", "history"],
       "question": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
       "answer": "b",
       "answerOptions": {
@@ -4498,6 +4693,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 196,
+      "categories": ["general", "history"],
       "question": "Warum nennt man die Zeit im Herbst 1989 in der DDR \"Die Wende\"? In dieser Zeit veränderte sich die DDR politisch ...",
       "answer": "a",
       "answerOptions": {
@@ -4521,6 +4717,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 197,
+      "categories": ["general", "history"],
       "question": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
       "answer": "a",
       "answerOptions": {
@@ -4544,6 +4741,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 198,
+      "categories": ["general", "history"],
       "question": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
       "answer": "c",
       "answerOptions": {
@@ -4567,6 +4765,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 199,
+      "categories": ["general", "history"],
       "question": "Mit der Abkürzung \"Stasi\" meinte man in der DDR ...",
       "answer": "b",
       "answerOptions": {
@@ -4590,6 +4789,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 200,
+      "categories": ["general", "history"],
       "question": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
       "answer": "c",
       "answerOptions": {
@@ -4613,6 +4813,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 201,
+      "categories": ["general", "history"],
       "question": "Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten?",
       "answer": "b",
       "answerOptions": {
@@ -4636,6 +4837,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 202,
+      "categories": ["general", "history"],
       "question": "Zu wem gehörte die DDR im \"Kalten Krieg\"?",
       "answer": "b",
       "answerOptions": {
@@ -4659,6 +4861,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 203,
+      "categories": ["general", "history"],
       "question": "Wie hieß das Wirtschaftssystem der DDR?",
       "answer": "b",
       "answerOptions": {
@@ -4682,6 +4885,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 204,
+      "categories": ["general", "history"],
       "question": "Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?",
       "answer": "b",
       "answerOptions": {
@@ -4705,6 +4909,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 205,
+      "categories": ["general", "history"],
       "question": "Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch ...",
       "answer": "a",
       "answerOptions": {
@@ -4728,6 +4933,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 206,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -4751,6 +4957,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 207,
+      "categories": ["general", "history"],
       "question": "In welchem Militärbündnis war die DDR Mitglied?",
       "answer": "c",
       "answerOptions": {
@@ -4774,6 +4981,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 208,
+      "categories": ["general", "history"],
       "question": "Was war die \"Stasi\"?",
       "answer": "c",
       "answerOptions": {
@@ -4797,6 +5005,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 209,
+      "categories": ["general", "history"],
       "question": "Welches war das Wappen der Deutschen Demokratischen Republik?",
       "questionImage": "209.png",
       "answer": "d",
@@ -4821,6 +5030,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 210,
+      "categories": ["general", "history"],
       "question": "Was ereignete sich am 17. Juni 1953 in der DDR?",
       "answer": "b",
       "answerOptions": {
@@ -4844,6 +5054,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 211,
+      "categories": ["general", "history"],
       "question": "Welcher Politiker steht für die \"Ostverträge\"?",
       "answer": "b",
       "answerOptions": {
@@ -4867,6 +5078,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 212,
+      "categories": ["general", "politics"],
       "question": "Wie heißt Deutschland mit vollem Namen?",
       "answer": "c",
       "answerOptions": {
@@ -4890,6 +5102,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 213,
+      "categories": ["general", "politics"],
       "question": "Wie viele Einwohner hat Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -4913,6 +5126,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 214,
+      "categories": ["general", "politics"],
       "question": "Welche Farben hat die deutsche Flagge?",
       "answer": "a",
       "answerOptions": {
@@ -4936,6 +5150,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 215,
+      "categories": ["general", "history"],
       "question": "Wer wird als \"Kanzler der Deutschen Einheit\" bezeichnet?",
       "answer": "b",
       "answerOptions": {
@@ -4959,6 +5174,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 216,
+      "categories": ["general", "politics"],
       "question": "Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?",
       "questionImage": "216.png",
       "answer": "a",
@@ -4983,6 +5199,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 217,
+      "categories": ["general", "history"],
       "question": "In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?",
       "answer": "d",
       "answerOptions": {
@@ -5006,6 +5223,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 218,
+      "categories": ["general", "history"],
       "question": "Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?",
       "answer": "b",
       "answerOptions": {
@@ -5029,6 +5247,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 219,
+      "categories": ["general", "history"],
       "question": "Die Bundesrepublik Deutschland hat die Grenzen von heute seit ...",
       "answer": "d",
       "answerOptions": {
@@ -5052,6 +5271,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 220,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag?",
       "answer": "d",
       "answerOptions": {
@@ -5075,6 +5295,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 221,
+      "categories": ["general", "politics"],
       "question": "Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das?",
       "answer": "a",
       "answerOptions": {
@@ -5098,6 +5319,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 222,
+      "categories": ["general", "politics"],
       "question": "Welches Land ist ein Nachbarland von Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -5121,6 +5343,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 223,
+      "categories": ["general", "politics"],
       "question": "Welches Land ist ein Nachbarland von Deutschland?",
       "answer": "c",
       "answerOptions": {
@@ -5144,6 +5367,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 224,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet die Abkürzung EU?",
       "answer": "b",
       "answerOptions": {
@@ -5167,6 +5391,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 225,
+      "categories": ["general", "politics"],
       "question": "In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?",
       "answer": "d",
       "answerOptions": {
@@ -5190,6 +5415,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 226,
+      "categories": ["general", "politics"],
       "question": "Welche ist die Flagge der Europäischen Union?",
       "questionImage": "226.png",
       "answer": "b",
@@ -5214,6 +5440,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 227,
+      "categories": ["general", "politics"],
       "question": "Welches Land ist ein Nachbarland von Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -5237,6 +5464,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 228,
+      "categories": ["general", "history"],
       "question": "Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?",
       "answer": "c",
       "answerOptions": {
@@ -5260,6 +5488,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 229,
+      "categories": ["general", "politics"],
       "question": "Welches Land ist ein Nachbarland von Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -5283,6 +5512,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 230,
+      "categories": ["general", "politics"],
       "question": "Das Europäische Parlament wird regelmäßig gewählt, nämlich alle ...",
       "answer": "a",
       "answerOptions": {
@@ -5306,6 +5536,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 231,
+      "categories": ["general", "politics"],
       "question": "Was bedeutet der Begriff \"europäische Integration\"?",
       "answer": "d",
       "answerOptions": {
@@ -5329,6 +5560,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 232,
+      "categories": ["general", "politics"],
       "question": "Wer wird bei der Europawahl gewählt?",
       "answer": "c",
       "answerOptions": {
@@ -5352,6 +5584,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 233,
+      "categories": ["general", "politics"],
       "question": "Welches Land ist ein Nachbarland von Deutschland?",
       "answer": "a",
       "answerOptions": {
@@ -5375,6 +5608,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 234,
+      "categories": ["general", "politics"],
       "question": "Wo ist ein Sitz des Europäischen Parlaments?",
       "answer": "d",
       "answerOptions": {
@@ -5398,6 +5632,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 235,
+      "categories": ["general", "politics", "history"],
       "question": "Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?",
       "questionImage": "235.png",
       "answer": "c",
@@ -5422,6 +5657,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 236,
+      "categories": ["general", "politics"],
       "question": "Wie viele Mitgliedstaaten hat die EU heute?",
       "answer": "d",
       "answerOptions": {
@@ -5445,6 +5681,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 237,
+      "categories": ["general", "politics", "history"],
       "question": "2007 wurde das 50-jährige Jubiläum der \"Römischen Verträge\" gefeiert. Was war der Inhalt der Verträge?",
       "answer": "b",
       "answerOptions": {
@@ -5468,6 +5705,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 238,
+      "categories": ["general", "politics"],
       "question": "An welchen Orten arbeitet das Europäische Parlament?",
       "answer": "b",
       "answerOptions": {
@@ -5491,6 +5729,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 239,
+      "categories": ["general", "politics", "history"],
       "question": "Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?",
       "answer": "b",
       "answerOptions": {
@@ -5514,6 +5753,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 240,
+      "categories": ["general", "history"],
       "question": "Seit wann bezahlt man in Deutschland mit dem Euro in bar?",
       "answer": "c",
       "answerOptions": {
@@ -5537,6 +5777,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 241,
+      "categories": ["general", "society"],
       "question": "Frau Seger bekommt ein Kind. Was muss sie tun, um Elterngeld zu erhalten?",
       "answer": "b",
       "answerOptions": {
@@ -5560,6 +5801,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 242,
+      "categories": ["general", "society"],
       "question": "Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?",
       "answer": "c",
       "answerOptions": {
@@ -5583,6 +5825,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 243,
+      "categories": ["general", "society"],
       "question": "Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?",
       "answer": "a",
       "answerOptions": {
@@ -5606,6 +5849,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 244,
+      "categories": ["general", "society"],
       "question": "Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?",
       "answer": "a",
       "answerOptions": {
@@ -5629,6 +5873,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 245,
+      "categories": ["general", "society"],
       "question": "Wer darf in Deutschland nicht als Paar zusammenleben?",
       "answer": "d",
       "answerOptions": {
@@ -5652,6 +5897,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 246,
+      "categories": ["general", "society"],
       "question": "Ab welchem Alter ist man in Deutschland volljährig?",
       "answer": "b",
       "answerOptions": {
@@ -5675,6 +5921,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 247,
+      "categories": ["general", "society"],
       "question": "Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?",
       "answer": "b",
       "answerOptions": {
@@ -5698,6 +5945,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 248,
+      "categories": ["general", "society"],
       "question": "Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe ...",
       "answer": "b",
       "answerOptions": {
@@ -5721,6 +5969,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 249,
+      "categories": ["general", "society"],
       "question": "Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?",
       "answer": "b",
       "answerOptions": {
@@ -5744,6 +5993,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 250,
+      "categories": ["general", "society"],
       "question": "In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man ...",
       "answer": "b",
       "answerOptions": {
@@ -5767,6 +6017,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 251,
+      "categories": ["general", "society"],
       "question": "Wenn man in Deutschland ein Kind schlägt, ...",
       "answer": "d",
       "answerOptions": {
@@ -5790,6 +6041,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 252,
+      "categories": ["general", "society"],
       "question": "In Deutschland ...",
       "answer": "a",
       "answerOptions": {
@@ -5813,6 +6065,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 253,
+      "categories": ["general", "society"],
       "question": "Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?",
       "answer": "a",
       "answerOptions": {
@@ -5836,6 +6089,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 254,
+      "categories": ["general", "society"],
       "question": "In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das \"Trennungsjahr\" einhalten. Was bedeutet das?",
       "answer": "d",
       "answerOptions": {
@@ -5859,6 +6113,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 255,
+      "categories": ["general", "society"],
       "question": "Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom ...",
       "answer": "c",
       "answerOptions": {
@@ -5882,6 +6137,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 256,
+      "categories": ["general", "society"],
       "question": "Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?",
       "answer": "d",
       "answerOptions": {
@@ -5905,6 +6161,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 257,
+      "categories": ["general", "society"],
       "question": "Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an ...",
       "answer": "b",
       "answerOptions": {
@@ -5928,6 +6185,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 258,
+      "categories": ["general", "society"],
       "question": "Was darf das Jugendamt in Deutschland?",
       "answer": "b",
       "answerOptions": {
@@ -5951,6 +6209,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 259,
+      "categories": ["general", "society"],
       "question": "Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der ...",
       "answer": "b",
       "answerOptions": {
@@ -5974,6 +6233,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 260,
+      "categories": ["general", "society"],
       "question": "In Deutschland hat ein Kind in der Schule ...",
       "answer": "d",
       "answerOptions": {
@@ -5997,6 +6257,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 261,
+      "categories": ["general", "society"],
       "question": "Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An ...",
       "answer": "b",
       "answerOptions": {
@@ -6020,6 +6281,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 262,
+      "categories": ["general", "society"],
       "question": "Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?",
       "answer": "a",
       "answerOptions": {
@@ -6043,6 +6305,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 263,
+      "categories": ["general", "society"],
       "question": "In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesetze verstoßen, ...",
       "answer": "a",
       "answerOptions": {
@@ -6066,6 +6329,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 264,
+      "categories": ["general", "society"],
       "question": "Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?",
       "answer": "a",
       "answerOptions": {
@@ -6089,6 +6353,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 265,
+      "categories": ["general", "society"],
       "question": "Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?",
       "answer": "d",
       "answerOptions": {
@@ -6112,6 +6377,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 266,
+      "categories": ["general", "society"],
       "question": "Wann beginnt die gesetzliche Nachtruhe in Deutschland?",
       "answer": "d",
       "answerOptions": {
@@ -6135,6 +6401,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 267,
+      "categories": ["general", "society"],
       "question": "Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?",
       "answer": "a",
       "answerOptions": {
@@ -6158,6 +6425,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 268,
+      "categories": ["general", "society"],
       "question": "Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?",
       "answer": "d",
       "answerOptions": {
@@ -6181,6 +6449,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 269,
+      "categories": ["general", "society"],
       "question": "In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf ...",
       "answer": "c",
       "answerOptions": {
@@ -6204,6 +6473,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 270,
+      "categories": ["general", "society"],
       "question": "Die Volkshochschule in Deutschland ist eine Einrichtung ...",
       "answer": "c",
       "answerOptions": {
@@ -6227,6 +6497,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 271,
+      "categories": ["general", "society"],
       "question": "Was ist in Deutschland ein Brauch zu Weihnachten?",
       "answer": "b",
       "answerOptions": {
@@ -6250,6 +6521,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 272,
+      "categories": ["general", "society"],
       "question": "Welche Lebensform ist in Deutschland nicht erlaubt?",
       "answer": "d",
       "answerOptions": {
@@ -6273,6 +6545,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 273,
+      "categories": ["general", "society"],
       "question": "Bei Erziehungsproblemen gehen Sie in Deutschland ...",
       "answer": "d",
       "answerOptions": {
@@ -6296,6 +6569,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 274,
+      "categories": ["general", "society"],
       "question": "Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?",
       "answer": "b",
       "answerOptions": {
@@ -6319,6 +6593,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 275,
+      "categories": ["general", "society"],
       "question": "Was braucht man in Deutschland für eine Ehescheidung?",
       "answer": "d",
       "answerOptions": {
@@ -6342,6 +6617,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 276,
+      "categories": ["general", "society"],
       "question": "Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?",
       "answer": "d",
       "answerOptions": {
@@ -6365,6 +6641,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 277,
+      "categories": ["general", "society"],
       "question": "Eine Frau, die ein zweijähriges Kind hat, bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung? Sie bekommt die Stelle nur deshalb nicht, weil sie ...",
       "answer": "d",
       "answerOptions": {
@@ -6388,6 +6665,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 278,
+      "categories": ["general", "society"],
       "question": "Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil er ...",
       "answer": "a",
       "answerOptions": {
@@ -6411,6 +6689,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 279,
+      "categories": ["general", "society"],
       "question": "In den meisten Mietshäusern in Deutschland gibt es eine \"Hausordnung\". Was steht in einer solchen \"Hausordnung\"? Sie nennt ...",
       "answer": "c",
       "answerOptions": {
@@ -6434,6 +6713,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 280,
+      "categories": ["general", "society"],
       "question": "Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie ...",
       "answer": "c",
       "answerOptions": {
@@ -6457,6 +6737,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 281,
+      "categories": ["general", "society"],
       "question": "Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland. Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verletzt? Das Recht auf ...",
       "answer": "b",
       "answerOptions": {
@@ -6480,6 +6761,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 282,
+      "categories": ["general", "society"],
       "question": "Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?",
       "answer": "b",
       "answerOptions": {
@@ -6503,6 +6785,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 283,
+      "categories": ["general", "society"],
       "question": "Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?",
       "answer": "b",
       "answerOptions": {
@@ -6526,6 +6809,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 284,
+      "categories": ["general", "society"],
       "question": "Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?",
       "answer": "b",
       "answerOptions": {
@@ -6549,6 +6833,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 285,
+      "categories": ["general", "society"],
       "question": "Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?",
       "answer": "d",
       "answerOptions": {
@@ -6572,6 +6857,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 286,
+      "categories": ["general", "society"],
       "question": "Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?",
       "answer": "a",
       "answerOptions": {
@@ -6595,6 +6881,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 287,
+      "categories": ["general", "society"],
       "question": "Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?",
       "answer": "c",
       "answerOptions": {
@@ -6618,6 +6905,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 288,
+      "categories": ["general", "history", "jewishLife"],
       "question": "Woraus begründet sich Deutschlands besondere Verantwortung für Israel?",
       "answer": "b",
       "answerOptions": {
@@ -6641,6 +6929,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 289,
+      "categories": ["general", "society"],
       "question": "Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil ...",
       "answer": "c",
       "answerOptions": {
@@ -6664,6 +6953,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 290,
+      "categories": ["general", "society"],
       "question": "Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?",
       "answer": "b",
       "answerOptions": {
@@ -6687,6 +6977,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 291,
+      "categories": ["general", "society"],
       "question": "Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil ...",
       "answer": "a",
       "answerOptions": {
@@ -6710,6 +7001,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 292,
+      "categories": ["general", "society"],
       "question": "Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?",
       "answer": "c",
       "answerOptions": {
@@ -6733,6 +7025,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 293,
+      "categories": ["general", "society"],
       "question": "Was ist in Deutschland ein Brauch zu Ostern?",
       "answer": "c",
       "answerOptions": {
@@ -6756,6 +7049,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 294,
+      "categories": ["general", "society"],
       "question": "Pfingsten ist ein ...",
       "answer": "a",
       "answerOptions": {
@@ -6779,6 +7073,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 295,
+      "categories": ["general", "society"],
       "question": "Welche Religion hat die europäische und deutsche Kultur geprägt?",
       "answer": "b",
       "answerOptions": {
@@ -6802,6 +7097,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 296,
+      "categories": ["general", "society"],
       "question": "In Deutschland nennt man die letzten vier Wochen vor Weihnachten ...",
       "answer": "c",
       "answerOptions": {
@@ -6825,6 +7121,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 297,
+      "categories": ["general", "society"],
       "question": "Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?",
       "answer": "d",
       "answerOptions": {
@@ -6848,6 +7145,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 298,
+      "categories": ["general", "society"],
       "question": "In der DDR lebten vor allem Migrantinnen und Migranten aus ...",
       "answer": "a",
       "answerOptions": {
@@ -6871,6 +7169,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 299,
+      "categories": ["general", "society"],
       "question": "Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man ...",
       "answer": "b",
       "answerOptions": {
@@ -6894,6 +7193,7 @@ const baseQuestionAnswerKey: QuestionAnswerKey = {
     },
     {
       "questionNumber": 300,
+      "categories": ["general", "society"],
       "question": "Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?",
       "answer": "a",
       "answerOptions": {

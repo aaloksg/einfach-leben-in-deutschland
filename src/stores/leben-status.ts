@@ -13,6 +13,7 @@ const STATUS_STORAGE_KEY = 'einfach-leben-in-deutschland-status'
 const LANGUAGE_STORAGE_KEY = 'einfach-leben-in-deutschland-target-language'
 const MOCK_TEST_RESULTS_STORAGE_KEY = 'einfach-leben-in-deutschland-mock-test-results'
 const MOCK_TEST_STATE_STORAGE_KEY = 'einfach-leben-in-deutschland-mock-test-selected-state'
+const PRACTICE_STATE_STORAGE_KEY = 'einfach-leben-in-deutschland-selected-state'
 
 const MOCK_TEST_TOTAL_QUESTIONS = 33
 const MOCK_TEST_GENERAL_QUESTIONS = 30
@@ -27,6 +28,11 @@ function isGermanStateCode (value: unknown): value is GermanStateCode {
 function loadSelectedMockState (): GermanStateCode {
   const raw = localStorage.getItem(MOCK_TEST_STATE_STORAGE_KEY)
   return isGermanStateCode(raw) ? raw : DEFAULT_STATE_CODE
+}
+
+function loadPracticeState (): GermanStateCode {
+  const raw = localStorage.getItem(PRACTICE_STATE_STORAGE_KEY)
+  return isGermanStateCode(raw) ? raw : loadSelectedMockState()
 }
 
 function loadStatus (): LocalStorageLebenStatus {
@@ -118,10 +124,28 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
     targetLanguage: localStorage.getItem(LANGUAGE_STORAGE_KEY) || 'en',
     mockTestResults: loadMockTestResults() as MockTestResult[],
     selectedMockState: loadSelectedMockState() as GermanStateCode,
+    // State whose questions are used in practice mode; only changes when a new test is started.
+    practiceState: loadPracticeState() as GermanStateCode,
+    // State currently chosen in the dropdown; not persisted until a new test is started.
+    selectedState: loadPracticeState() as GermanStateCode,
   }),
 
   getters: {
-    totalQuestions: () => GENERAL_QUESTION_RANGE.end,
+    practiceQuestionNumbers (state): number[] {
+      const stateRange = STATE_QUESTION_RANGES[state.practiceState]
+      const numbers: number[] = []
+      for (let i = GENERAL_QUESTION_RANGE.start; i <= GENERAL_QUESTION_RANGE.end; i++) numbers.push(i)
+      for (let i = stateRange.start; i <= stateRange.end; i++) numbers.push(i)
+      return numbers
+    },
+
+    totalQuestions (): number {
+      return this.practiceQuestionNumbers.length
+    },
+
+    practiceStateName (state): string {
+      return STATE_QUESTION_RANGES[state.practiceState].stateName
+    },
 
     stateOptions: () => STATE_OPTION_ITEMS,
 
@@ -186,10 +210,8 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
 
     firstUnansweredQuestionNumber (): number {
       const answered = this.answeredMap
-      for (let i = GENERAL_QUESTION_RANGE.start; i <= GENERAL_QUESTION_RANGE.end; i++) {
-        if (!answered.has(i)) return i
-      }
-      return GENERAL_QUESTION_RANGE.start
+      const numbers = this.practiceQuestionNumbers
+      return numbers.find((n) => !answered.has(n)) ?? numbers[0] ?? GENERAL_QUESTION_RANGE.start
     },
 
     setTargetLanguage (language: string) {
@@ -200,6 +222,16 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
     startAfresh () {
       this.answeredQuestions = []
       this.persist()
+      this.applySelectedState()
+    },
+
+    setSelectedState (stateCode: GermanStateCode) {
+      this.selectedState = stateCode
+    },
+
+    applySelectedState () {
+      this.practiceState = this.selectedState
+      localStorage.setItem(PRACTICE_STATE_STORAGE_KEY, this.selectedState)
     },
 
     setSelectedMockState (stateCode: GermanStateCode) {

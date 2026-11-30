@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { categoriesFor } from './question-categories.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(__dirname, '..')
@@ -17,6 +18,7 @@ function main() {
 
   const entries = questions.map((q) => ({
     questionNumber: q.questionNumber,
+    categories: categoriesFor(q.questionNumber),
     question: q.question,
     ...(q.questionImage ? { questionImage: q.questionImage } : {}),
     answer: null,

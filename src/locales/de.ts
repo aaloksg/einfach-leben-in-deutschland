@@ -2158,5 +2158,13 @@ export default {
       answer_d: 'Türkei'
     },
     ...deState.questions
+  },
+  categories: {
+    general: 'Allgemein',
+    state: 'Bundesland',
+    politics: 'Politik',
+    history: 'Geschichte',
+    society: 'Mensch und Gesellschaft',
+    jewishLife: 'Jüdisches Leben und Antisemitismus'
   }
 }

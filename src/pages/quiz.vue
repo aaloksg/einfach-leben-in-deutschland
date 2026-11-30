@@ -4,7 +4,7 @@
     style="min-height: 100vh"
   >
     <v-toolbar
-      color="primary"
+      :color="toolbarColor"
       density="comfortable"
     >
       <v-btn
@@ -32,6 +32,32 @@
         @click="goNext"
       />
     </v-toolbar>
+    <v-toolbar
+      v-if="showMockTimerBar"
+      class="px-4"
+      color="warning-lighten-1"
+      density="comfortable"
+    >
+      <div class="d-flex flex-column flex-grow-1 align-center mr-4">
+        <div class="text-body-2 font-weight-medium mb-1">{{ mockAnsweredCount }} / {{ mockTotalCount }}</div>
+        <v-progress-linear
+          color="success"
+          height="8"
+          :model-value="mockProgressPercent"
+          rounded
+        />
+      </div>
+
+      <div class="text-body-1 font-weight-bold mr-4">{{ formattedMockRemaining }}</div>
+
+      <v-btn
+        color="error"
+        variant="flat"
+        @click="finishMockTest"
+      >
+        Test beenden
+      </v-btn>
+    </v-toolbar>
 
     <v-main class="flex-grow-1">
       <v-container style="max-width: 700px">
@@ -47,7 +73,7 @@
         <v-chip
           v-if="isMockTest"
           class="mb-4 ml-2"
-          color="warning"
+          color="warning-lighten-1"
           variant="flat"
         >
           Mock-Test
@@ -64,7 +90,7 @@
           <div class="text-h6 flex-grow-1">{{ currentEntry.question }}</div>
 
           <v-btn
-            v-if="!isMockTest"
+            v-if="!isMockInProgress"
             icon="mdi-translate"
             size="small"
             variant="text"
@@ -72,8 +98,31 @@
           />
         </div>
 
+        <div
+          v-if="!isMockInProgress"
+          class="d-flex flex-wrap ga-1 mb-3"
+        >
+          <v-chip
+            v-for="category in currentEntry.categories"
+            :key="category"
+            :color="QUESTION_CATEGORY_COLORS[category]"
+            label
+            size="x-small"
+            variant="tonal"
+          >
+            {{ de.categories[category] }}
+            <v-tooltip
+              activator="parent"
+              location="bottom"
+              open-on-click
+            >
+              {{ translatedCategory(category) }}
+            </v-tooltip>
+          </v-chip>
+        </div>
+
         <v-alert
-          v-if="showQuestionTranslation && !isMockTest"
+          v-if="showQuestionTranslation && !isMockInProgress"
           class="mb-4"
           density="compact"
           type="info"
@@ -103,7 +152,7 @@
               />
 
               <v-btn
-                v-if="!isMockTest"
+                v-if="!isMockInProgress"
                 icon="mdi-translate"
                 size="small"
                 variant="text"
@@ -112,7 +161,7 @@
             </div>
 
             <v-alert
-              v-if="shownAnswerTranslations[letter] && !isMockTest"
+              v-if="shownAnswerTranslations[letter] && !isMockInProgress"
               class="mb-2 ml-8"
               density="compact"
               type="info"
@@ -149,43 +198,15 @@
         Weiter
       </v-btn>
     </v-toolbar>
-
-    <v-toolbar
-      v-if="showMockTimerBar"
-      class="px-4"
-      color="warning"
-      density="comfortable"
-    >
-      <div class="d-flex flex-column flex-grow-1 mr-4">
-        <div class="text-body-2 font-weight-medium mb-1">
-          Fortschritt: {{ mockAnsweredCount }} / {{ mockTotalCount }} beantwortet
-        </div>
-        <v-progress-linear
-          color="success"
-          height="8"
-          :model-value="mockProgressPercent"
-          rounded
-        />
-      </div>
-
-      <div class="text-body-1 font-weight-bold mr-4">Verbleibende Zeit: {{ formattedMockRemaining }}</div>
-
-      <v-btn
-        color="error"
-        variant="flat"
-        @click="finishMockTest"
-      >
-        Test beenden
-      </v-btn>
-    </v-toolbar>
   </div>
 </template>
 
 <script lang="ts" setup>
-import type { AnswerValue } from '../../types/question-answer-key'
+import type { AnswerValue, QuestionCategory } from '../../types/question-answer-key'
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import questionAnswerKey from '@/data/question-answer-key'
+import { QUESTION_CATEGORY_COLORS } from '@/data/question-categories'
 import de from '@/locales/de'
 import en from '@/locales/en'
 import { useLebenStatusStore } from '@/stores/leben-status'
@@ -201,6 +222,14 @@ let timerInterval: ReturnType<typeof setInterval> | undefined
 
 const isOverview = computed(() => route.query.mode === 'overview')
 const isMockTest = computed(() => route.query.test === 'mock' || route.query.source === 'mock')
+const isMockInProgress = computed(() => isMockTest.value && !isOverview.value)
+// Matches the mode chips below: lighter warning for mock tests (incl. mock review), secondary for overview.
+// The lighter shade also separates it from the darker warning timer bar underneath.
+const toolbarColor = computed(() => {
+  if (isMockTest.value) return 'warning'
+  if (isOverview.value) return 'secondary'
+  return 'primary'
+})
 const reportId = computed(() => (typeof route.query.report === 'string' ? route.query.report : ''))
 const overviewMockReport = computed(() => (reportId.value ? store.getMockReport(reportId.value) : undefined))
 
@@ -217,7 +246,7 @@ const navigableQuestionNumbers = computed(() => {
   if (isMockTest.value && !isOverview.value) return activeMockQuestionNumbers.value
   if (isMockTest.value && isOverview.value) return overviewMockQuestionNumbers.value
   if (isOverview.value) return store.answeredQuestionNumbers
-  return Array.from({ length: store.totalQuestions }, (_, i) => i + 1)
+  return store.practiceQuestionNumbers
 })
 
 const currentQuestionNumber = computed<number>({
@@ -321,6 +350,10 @@ const translatedEntry = computed(() => {
 const translatedQuestion = computed(() => translatedEntry.value?.question ?? '')
 function translatedAnswer(letter: AnswerValue) {
   return translatedEntry.value?.[`answer_${letter}`] ?? ''
+}
+const translatedCategory = (category: QuestionCategory) => {
+  const messages = localeMessages[store.targetLanguage] ?? en
+  return messages.categories[category]
 }
 
 const showMockTimerBar = computed(() => isMockTest.value && !isOverview.value && Boolean(store.activeMockTest))

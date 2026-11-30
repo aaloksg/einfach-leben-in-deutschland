@@ -4,6 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { categoriesFor } from './question-categories.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(__dirname, '..')
@@ -93,6 +94,7 @@ function main() {
 
     dataEntries.push({
       questionNumber: q.questionNumber,
+      categories: categoriesFor(q.questionNumber),
       question,
       ...(questionImage ? { questionImage } : {}),
       answer,

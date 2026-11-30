@@ -337,6 +337,7 @@ export const STATE_QUESTION_ANSWER_KEY: Record<number, AnswerValue | null> = {
 export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   {
     "questionNumber": 301,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Baden-Württemberg?",
     "questionImage": "Baden-Wuerttemberg/1.png",
     "answer": 'a',
@@ -361,6 +362,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 302,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Baden-Württemberg?",
     "answer": 'b',
     "answerOptions": {
@@ -384,6 +386,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 303,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Baden-Württemberg gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -407,6 +410,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 304,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Baden-Württemberg bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -430,6 +434,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 305,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Baden-Württemberg?",
     "answer": 'b',
     "answerOptions": {
@@ -453,6 +458,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 306,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Baden-Württemberg über politische Themen informieren?",
     "answer": 'c',
     "answerOptions": {
@@ -476,6 +482,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 307,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Baden-Württemberg heißt ...",
     "answer": 'b',
     "answerOptions": {
@@ -499,6 +506,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 308,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Baden-Württemberg?",
     "questionImage": "Baden-Wuerttemberg/8.png",
     "answer": 'b',
@@ -523,6 +531,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 309,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Baden-Württemberg?",
     "answer": 'd',
     "answerOptions": {
@@ -546,6 +555,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 310,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Baden-Württemberg nicht?",
     "answer": 'd',
     "answerOptions": {
@@ -569,6 +579,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 311,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Freistaat Bayern?",
     "questionImage": "Bayern/1.png",
     "answer": 'b',
@@ -593,6 +604,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 312,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Bayern?",
     "answer": 'd',
     "answerOptions": {
@@ -616,6 +628,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 313,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Bayern gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -639,6 +652,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 314,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Bayern bei Kommunalwahlen wählen?",
     "answer": 'c',
     "answerOptions": {
@@ -662,6 +676,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 315,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Bayern?",
     "answer": 'b',
     "answerOptions": {
@@ -685,6 +700,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 316,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Bayern über politische Themen informieren?",
     "answer": 'b',
     "answerOptions": {
@@ -708,6 +724,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 317,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Bayern heißt ...",
     "answer": 'd',
     "answerOptions": {
@@ -731,6 +748,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 318,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Bayern?",
     "questionImage": "Bayern/8.png",
     "answer": 'd',
@@ -755,6 +773,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 319,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Bayern?",
     "answer": 'd',
     "answerOptions": {
@@ -778,6 +797,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 320,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Bayern nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -801,6 +821,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 321,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Berlin?",
     "questionImage": "Berlin/1.png",
     "answer": 'd',
@@ -825,6 +846,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 322,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Bezirk von Berlin?",
     "answer": 'c',
     "answerOptions": {
@@ -848,6 +870,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 323,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird das Landesparlament in Berlin gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -871,6 +894,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 324,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Berlin bei Kommunalwahlen (Wahl der Bezirksverordnetenversammlung) wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -894,6 +918,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 325,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Berlin?",
     "answer": 'b',
     "answerOptions": {
@@ -917,6 +942,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 326,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Berlin über politische Themen informieren?",
     "answer": 'd',
     "answerOptions": {
@@ -940,6 +966,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 327,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist ein Stadtstaat?",
     "answer": 'a',
     "answerOptions": {
@@ -963,6 +990,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 328,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Berlin?",
     "questionImage": "Berlin/8.png",
     "answer": 'd',
@@ -987,6 +1015,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 329,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Berlin?",
     "answer": 'd',
     "answerOptions": {
@@ -1010,6 +1039,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 330,
+    "categories": ["state", "politics"],
     "question": "Welche Senatorin/welchen Senator hat Berlin nicht?",
     "answer": 'c',
     "answerOptions": {
@@ -1033,6 +1063,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 331,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Brandenburg?",
     "questionImage": "Brandenburg/1.png",
     "answer": 'a',
@@ -1057,6 +1088,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 332,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Brandenburg?",
     "answer": 'a',
     "answerOptions": {
@@ -1080,6 +1112,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 333,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Brandenburg gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -1103,6 +1136,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 334,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Brandenburg bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -1126,6 +1160,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 335,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Brandenburg?",
     "answer": 'b',
     "answerOptions": {
@@ -1149,6 +1184,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 336,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Brandenburg über politische Themen informieren?",
     "answer": 'c',
     "answerOptions": {
@@ -1172,6 +1208,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 337,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Brandenburg heißt ...",
     "answer": 'a',
     "answerOptions": {
@@ -1195,6 +1232,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 338,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Brandenburg?",
     "questionImage": "Brandenburg/8.png",
     "answer": 'd',
@@ -1219,6 +1257,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 339,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Brandenburg?",
     "answer": 'd',
     "answerOptions": {
@@ -1242,6 +1281,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 340,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Brandenburg nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -1265,6 +1305,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 341,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zur Freien Hansestadt Bremen? B ild 1 Bild 2 Bild 3 Bild 4",
     "questionImage": "Bremen/1.png",
     "answer": 'c',
@@ -1289,6 +1330,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 342,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Stadtteil von Bremen?",
     "answer": 'b',
     "answerOptions": {
@@ -1312,6 +1354,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 343,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird das Landesparlament in Bremen gewählt?",
     "answer": 'b',
     "answerOptions": {
@@ -1335,6 +1378,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 344,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Bremen bei den Wahlen zur Bürgerschaft (Landtag) wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -1358,6 +1402,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 345,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Bremen?",
     "answer": 'b',
     "answerOptions": {
@@ -1381,6 +1426,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 346,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Bremen über politische Themen informieren?",
     "answer": 'b',
     "answerOptions": {
@@ -1404,6 +1450,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 347,
+    "categories": ["state", "politics"],
     "question": "Was ist ein deutscher Stadtstaat?",
     "answer": 'a',
     "answerOptions": {
@@ -1427,6 +1474,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 348,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Bremen?",
     "questionImage": "Bremen/8.png",
     "answer": 'a',
@@ -1451,6 +1499,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 349,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Bremen?",
     "answer": 'c',
     "answerOptions": {
@@ -1474,6 +1523,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 350,
+    "categories": ["state", "politics"],
     "question": "Welche Senatorin/welchen Senator hat Bremen nicht?",
     "answer": 'a',
     "answerOptions": {
@@ -1497,6 +1547,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 351,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zur Freien und Hansestadt Hamburg?",
     "questionImage": "Hamburg/1.png",
     "answer": 'b',
@@ -1521,6 +1572,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 352,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Bezirk von Hamburg?",
     "answer": 'a',
     "answerOptions": {
@@ -1544,6 +1596,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 353,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird das Landesparlament in Hamburg gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -1567,6 +1620,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 354,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Hamburg bei Kommunalwahlen (Wahl der Bezirksversammlungen) wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -1590,6 +1644,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 355,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Hamburg?",
     "answer": 'b',
     "answerOptions": {
@@ -1613,6 +1668,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 356,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Hamburg über politische Themen informieren?",
     "answer": 'd',
     "answerOptions": {
@@ -1636,6 +1692,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 357,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist ein Stadtstaat?",
     "answer": 'a',
     "answerOptions": {
@@ -1659,6 +1716,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 358,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Hamburg?",
     "questionImage": "Hamburg/8.png",
     "answer": 'c',
@@ -1683,6 +1741,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 359,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Hamburg?",
     "answer": 'b',
     "answerOptions": {
@@ -1706,6 +1765,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 360,
+    "categories": ["state", "politics"],
     "question": "Welche Senatorin/welchen Senator hat Hamburg nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -1729,6 +1789,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 361,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Hessen? B ild 1 Bild 2 Bild 3 Bild 4",
     "questionImage": "Hessen/1.png",
     "answer": 'a',
@@ -1753,6 +1814,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 362,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Hessen?",
     "answer": 'd',
     "answerOptions": {
@@ -1776,6 +1838,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 363,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Hessen gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -1799,6 +1862,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 364,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Hessen bei Kommunalwahlen wählen?",
     "answer": 'c',
     "answerOptions": {
@@ -1822,6 +1886,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 365,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Hessen?",
     "answer": 'b',
     "answerOptions": {
@@ -1845,6 +1910,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 366,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Hessen über politische Themen informieren?",
     "answer": 'a',
     "answerOptions": {
@@ -1868,6 +1934,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 367,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Hessen heißt ...",
     "answer": 'd',
     "answerOptions": {
@@ -1891,6 +1958,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 368,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Hessen?",
     "questionImage": "Hessen/8.png",
     "answer": 'c',
@@ -1915,6 +1983,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 369,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Hessen?",
     "answer": 'd',
     "answerOptions": {
@@ -1938,6 +2007,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 370,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Hessen nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -1961,6 +2031,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 371,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Mecklenburg-Vorpommern?",
     "questionImage": "Mecklenburg-Vorpommern/1.png",
     "answer": 'c',
@@ -1985,6 +2056,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 372,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Mecklenburg-Vorpommern?",
     "answer": 'b',
     "answerOptions": {
@@ -2008,6 +2080,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 373,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Mecklenburg-Vorpommern gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -2031,6 +2104,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 374,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Mecklenburg-Vorpommern bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -2054,6 +2128,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 375,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Mecklenburg-Vorpommern?",
     "answer": 'b',
     "answerOptions": {
@@ -2077,6 +2152,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 376,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Mecklenburg-Vorpommern über politische Themen informieren?",
     "answer": 'a',
     "answerOptions": {
@@ -2100,6 +2176,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 377,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Mecklenburg-Vorpommern heißt ...",
     "answer": 'b',
     "answerOptions": {
@@ -2123,6 +2200,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 378,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Mecklenburg-Vorpommern?",
     "questionImage": "Mecklenburg-Vorpommern/8.png",
     "answer": 'c',
@@ -2147,6 +2225,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 379,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Mecklenburg-Vorpommern?",
     "answer": 'd',
     "answerOptions": {
@@ -2170,6 +2249,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 380,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Mecklenburg-Vorpommern nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -2193,6 +2273,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 381,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Niedersachsen?",
     "questionImage": "Niedersachsen/1.png",
     "answer": 'c',
@@ -2217,6 +2298,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 382,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Niedersachsen?",
     "answer": 'a',
     "answerOptions": {
@@ -2240,6 +2322,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 383,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Niedersachsen gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -2263,6 +2346,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 384,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Niedersachsen bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -2286,6 +2370,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 385,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Niedersachsen?",
     "answer": 'b',
     "answerOptions": {
@@ -2309,6 +2394,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 386,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Niedersachsen über politische Themen informieren?",
     "answer": 'a',
     "answerOptions": {
@@ -2332,6 +2418,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 387,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Niedersachsen heißt ...",
     "answer": 'a',
     "answerOptions": {
@@ -2355,6 +2442,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 388,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Niedersachsen?",
     "questionImage": "Niedersachsen/8.png",
     "answer": 'a',
@@ -2379,6 +2467,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 389,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Niedersachsen?",
     "answer": 'd',
     "answerOptions": {
@@ -2402,6 +2491,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 390,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Niedersachsen nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -2425,6 +2515,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 391,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Nordrhein-Westfalen?",
     "questionImage": "Nordrhein-Westfalen/1.png",
     "answer": 'b',
@@ -2449,6 +2540,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 392,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Nordrhein-Westfalen?",
     "answer": 'b',
     "answerOptions": {
@@ -2472,6 +2564,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 393,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Nordrhein-Westfalen gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -2495,6 +2588,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 394,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Nordrhein-Westfalen bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -2518,6 +2612,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 395,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Nordrhein-Westfalen?",
     "answer": 'b',
     "answerOptions": {
@@ -2541,6 +2636,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 396,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Nordrhein-Westfalen über politische Themen informieren?",
     "answer": 'd',
     "answerOptions": {
@@ -2564,6 +2660,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 397,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Nordrhein-Westfalen heißt ...",
     "answer": 'c',
     "answerOptions": {
@@ -2587,6 +2684,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 398,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Nordrhein-Westfalen?",
     "questionImage": "Nordrhein-Westfalen/8.png",
     "answer": 'c',
@@ -2611,6 +2709,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 399,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Nordrhein-Westfalen?",
     "answer": 'd',
     "answerOptions": {
@@ -2634,6 +2733,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 400,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Nordrhein-Westfalen nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -2657,6 +2757,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 401,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Rheinland-Pfalz?",
     "questionImage": "Rheinland-Pfalz/1.png",
     "answer": 'a',
@@ -2681,6 +2782,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 402,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Rheinland-Pfalz?",
     "answer": 'a',
     "answerOptions": {
@@ -2704,6 +2806,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 403,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Rheinland-Pfalz gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -2727,6 +2830,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 404,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Rheinland-Pfalz bei Kommunalwahlen wählen?",
     "answer": 'c',
     "answerOptions": {
@@ -2750,6 +2854,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 405,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Rheinland-Pfalz?",
     "answer": 'b',
     "answerOptions": {
@@ -2773,6 +2878,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 406,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Rheinland-Pfalz über politische Themen informieren?",
     "answer": 'd',
     "answerOptions": {
@@ -2796,6 +2902,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 407,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Rheinland-Pfalz heißt ...",
     "answer": 'a',
     "answerOptions": {
@@ -2819,6 +2926,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 408,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Rheinland-Pfalz?",
     "questionImage": "Rheinland-Pfalz/8.png",
     "answer": 'a',
@@ -2843,6 +2951,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 409,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Rheinland-Pfalz?",
     "answer": 'd',
     "answerOptions": {
@@ -2866,6 +2975,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 410,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Rheinland-Pfalz nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -2889,6 +2999,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 411,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Saarland?",
     "questionImage": "Saarland/1.png",
     "answer": 'd',
@@ -2913,6 +3024,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 412,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis im Saarland?",
     "answer": 'c',
     "answerOptions": {
@@ -2936,6 +3048,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 413,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag des Saarlandes gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -2959,6 +3072,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 414,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man im Saarland bei Kommunalwahlen wählen?",
     "answer": 'c',
     "answerOptions": {
@@ -2982,6 +3096,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 415,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge des Saarlandes?",
     "answer": 'b',
     "answerOptions": {
@@ -3005,6 +3120,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 416,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich im Saarland über politische Themen informieren?",
     "answer": 'b',
     "answerOptions": {
@@ -3028,6 +3144,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 417,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt des Saarlandes heißt ...",
     "answer": 'c',
     "answerOptions": {
@@ -3051,6 +3168,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 418,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist das Saarland?",
     "questionImage": "Saarland/8.png",
     "answer": 'b',
@@ -3075,6 +3193,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 419,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef des Saarlandes?",
     "answer": 'd',
     "answerOptions": {
@@ -3098,6 +3217,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 420,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat das Saarland nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -3121,6 +3241,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 421,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Freistaat Sachsen? B ild 1 Bild 2 Bild 3 Bild 4",
     "questionImage": "Sachsen/1.png",
     "answer": 'd',
@@ -3145,6 +3266,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 422,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Sachsen?",
     "answer": 'a',
     "answerOptions": {
@@ -3168,6 +3290,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 423,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Sachsen gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -3191,6 +3314,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 424,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Sachsen bei Kommunalwahlen wählen?",
     "answer": 'c',
     "answerOptions": {
@@ -3214,6 +3338,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 425,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Sachsen?",
     "answer": 'b',
     "answerOptions": {
@@ -3237,6 +3362,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 426,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Sachsen über politische Themen informieren?",
     "answer": 'a',
     "answerOptions": {
@@ -3260,6 +3386,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 427,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Sachsen heißt ...",
     "answer": 'b',
     "answerOptions": {
@@ -3283,6 +3410,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 428,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Sachsen?",
     "questionImage": "Sachsen/8.png",
     "answer": 'd',
@@ -3307,6 +3435,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 429,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Sachsen?",
     "answer": 'd',
     "answerOptions": {
@@ -3330,6 +3459,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 430,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Sachsen nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -3353,6 +3483,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 431,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Sachsen-Anhalt? B ild 1 Bild 2 Bild 3 Bild 4",
     "questionImage": "Sachsen-Anhalt/1.png",
     "answer": 'd',
@@ -3377,6 +3508,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 432,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Sachsen-Anhalt?",
     "answer": 'd',
     "answerOptions": {
@@ -3400,6 +3532,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 433,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Sachsen-Anhalt gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -3423,6 +3556,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 434,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Sachsen-Anhalt bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -3446,6 +3580,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 435,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Sachsen-Anhalt?",
     "answer": 'b',
     "answerOptions": {
@@ -3469,6 +3604,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 436,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Sachsen-Anhalt über politische Themen informieren?",
     "answer": 'b',
     "answerOptions": {
@@ -3492,6 +3628,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 437,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Sachsen-Anhalt heißt ...",
     "answer": 'c',
     "answerOptions": {
@@ -3515,6 +3652,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 438,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Sachsen-Anhalt?",
     "questionImage": "Sachsen-Anhalt/8.png",
     "answer": 'c',
@@ -3539,6 +3677,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 439,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Sachsen-Anhalt?",
     "answer": 'd',
     "answerOptions": {
@@ -3562,6 +3701,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 440,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Sachsen-Anhalt nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -3585,6 +3725,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 441,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Bundesland Schleswig-Holstein? B ild 1 Bild 2 Bild 3 Bild 4",
     "questionImage": "Schleswig-Holstein/1.png",
     "answer": 'c',
@@ -3609,6 +3750,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 442,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Schleswig-Holstein?",
     "answer": 'c',
     "answerOptions": {
@@ -3632,6 +3774,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 443,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Schleswig-Holstein gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -3655,6 +3798,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 444,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Schleswig-Holstein bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -3678,6 +3822,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 445,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Schleswig-Holstein?",
     "answer": 'b',
     "answerOptions": {
@@ -3701,6 +3846,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 446,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Schleswig-Holstein über politische Themen informieren?",
     "answer": 'c',
     "answerOptions": {
@@ -3724,6 +3870,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 447,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Schleswig-Holstein heißt ...",
     "answer": 'd',
     "answerOptions": {
@@ -3747,6 +3894,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 448,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Schleswig-Holstein?",
     "questionImage": "Schleswig-Holstein/8.png",
     "answer": 'a',
@@ -3771,6 +3919,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 449,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Schleswig-Holstein?",
     "answer": 'd',
     "answerOptions": {
@@ -3794,6 +3943,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 450,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Schleswig-Holstein nicht?",
     "answer": 'b',
     "answerOptions": {
@@ -3817,6 +3967,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 451,
+    "categories": ["state", "politics"],
     "question": "Welches Wappen gehört zum Freistaat Thüringen?",
     "questionImage": "Thueringen/1.png",
     "answer": 'd',
@@ -3841,6 +3992,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 452,
+    "categories": ["state", "politics"],
     "question": "Welches ist ein Landkreis in Thüringen?",
     "answer": 'd',
     "answerOptions": {
@@ -3864,6 +4016,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 453,
+    "categories": ["state", "politics"],
     "question": "Für wie viele Jahre wird der Landtag in Thüringen gewählt?",
     "answer": 'c',
     "answerOptions": {
@@ -3887,6 +4040,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 454,
+    "categories": ["state", "politics"],
     "question": "Ab welchem Alter darf man in Thüringen bei Kommunalwahlen wählen?",
     "answer": 'b',
     "answerOptions": {
@@ -3910,6 +4064,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 455,
+    "categories": ["state", "politics"],
     "question": "Welche Farben hat die Landesflagge von Thüringen?",
     "answer": 'b',
     "answerOptions": {
@@ -3933,6 +4088,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 456,
+    "categories": ["state", "politics"],
     "question": "Wo können Sie sich in Thüringen über politische Themen informieren?",
     "answer": 'c',
     "answerOptions": {
@@ -3956,6 +4112,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 457,
+    "categories": ["state", "politics"],
     "question": "Die Landeshauptstadt von Thüringen heißt ...",
     "answer": 'b',
     "answerOptions": {
@@ -3979,6 +4136,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 458,
+    "categories": ["state", "politics"],
     "question": "Welches Bundesland ist Thüringen?",
     "questionImage": "Thueringen/8.png",
     "answer": 'b',
@@ -4003,6 +4161,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 459,
+    "categories": ["state", "politics"],
     "question": "Wie nennt man die Regierungschefin/den Regierungschef in Thüringen?",
     "answer": 'd',
     "answerOptions": {
@@ -4026,6 +4185,7 @@ export const stateSpecificQuestions: QuestionAnswerEntry[] = [
   },
   {
     "questionNumber": 460,
+    "categories": ["state", "politics"],
     "question": "Welche Ministerin/welchen Minister hat Thüringen nicht?",
     "answer": 'b',
     "answerOptions": {
