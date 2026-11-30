@@ -31,8 +31,12 @@
           >
             <v-expansion-panel-title>
               <div class="d-flex align-center w-100">
-                <div class="text-body-1 font-weight-medium">
-                  {{ formatDateTime(report.startedAt) }}
+                <div class="text-body-1 font-weight-medium d-flex align-center ga-2">
+                  <span
+                    ><span class="text-green font-weight-bold">{{ reportCorrectCount(report) }}</span>
+                    {{ `/ ${report.questionNumbers.length}` }}</span
+                  >
+                  <span>{{ formatDateTime(report.startedAt) }}</span>
                 </div>
                 <v-spacer />
                 <v-chip

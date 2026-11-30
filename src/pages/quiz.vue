@@ -32,32 +32,6 @@
         @click="goNext"
       />
     </v-toolbar>
-    <v-toolbar
-      v-if="showMockTimerBar"
-      class="px-4"
-      color="warning-lighten-1"
-      density="comfortable"
-    >
-      <div class="d-flex flex-column flex-grow-1 align-center mr-4">
-        <div class="text-body-2 font-weight-medium mb-1">{{ mockAnsweredCount }} / {{ mockTotalCount }}</div>
-        <v-progress-linear
-          color="success"
-          height="8"
-          :model-value="mockProgressPercent"
-          rounded
-        />
-      </div>
-
-      <div class="text-body-1 font-weight-bold mr-4">{{ formattedMockRemaining }}</div>
-
-      <v-btn
-        color="error"
-        variant="flat"
-        @click="finishMockTest"
-      >
-        Test beenden
-      </v-btn>
-    </v-toolbar>
 
     <v-main class="flex-grow-1">
       <v-container style="max-width: 700px">
@@ -174,6 +148,34 @@
       </v-container>
     </v-main>
 
+    <v-toolbar
+      v-if="showMockTimerBar"
+      class="px-4"
+      color="warning-lighten-1"
+      density="comfortable"
+    >
+      <div class="d-flex align-center w-100 ga-2">
+        <div class="d-flex flex-column flex-grow-1 align-center mr-4">
+          <div class="text-body-2 font-weight-medium mb-1">{{ mockAnsweredCount }} / {{ mockTotalCount }}</div>
+          <v-progress-linear
+            color="success"
+            height="8"
+            :model-value="mockProgressPercent"
+            rounded
+          />
+        </div>
+
+        <div class="text-body-1 font-weight-bold mr-4">{{ formattedMockRemaining }}</div>
+
+        <v-btn
+          color="error"
+          variant="flat"
+          @click="finishMockTest"
+        >
+          Test beenden
+        </v-btn>
+      </div>
+    </v-toolbar>
     <v-toolbar density="comfortable">
       <v-btn
         :disabled="!canGoPrev"
