@@ -59,8 +59,12 @@
                 <span class="text-red font-weight-bold">{{ reportWrongCount(report) }}</span>
               </div>
               <div class="mb-2">Vollständig beantwortet: {{ report.isComplete ? 'Ja' : 'Nein' }}</div>
-              <div class="mb-4 d-flex align-center ga-2">
-                Ergebnisstatus:
+              <div class="mb-4">
+                <p>
+                  Ergebnisstatus:<span class="text-subtitle-1">{{
+                    ` (Bestehensgrenze: ${PASS_MARK} / ${report.questionNumbers.length})`
+                  }}</span>
+                </p>
                 <v-chip
                   :color="reportResultColor(report)"
                   size="small"
@@ -68,7 +72,6 @@
                 >
                   {{ reportResultLabel(report) }}
                 </v-chip>
-                <span class="text-caption">(Bestehensgrenze: 15 / 33)</span>
               </div>
 
               <div class="d-flex flex-wrap ga-2">
@@ -103,6 +106,8 @@ import { useRouter } from 'vue-router'
 import questionAnswerKey from '@/data/question-answer-key'
 import { useLebenStatusStore } from '@/stores/leben-status'
 
+const PASS_MARK = 17
+
 const router = useRouter()
 const store = useLebenStatusStore()
 
@@ -130,12 +135,12 @@ function stateLabel(stateCode: MockTestResult['stateCode']) {
 
 function reportResultLabel(report: MockTestResult) {
   if (report.isInProgress) return 'In Bearbeitung'
-  return reportCorrectCount(report) >= 15 ? 'Bestanden' : 'Nicht bestanden'
+  return reportCorrectCount(report) >= PASS_MARK ? 'Bestanden' : 'Nicht bestanden'
 }
 
 function reportResultColor(report: MockTestResult) {
   if (report.isInProgress) return 'warning'
-  return reportCorrectCount(report) >= 15 ? 'success' : 'error'
+  return reportCorrectCount(report) >= PASS_MARK ? 'success' : 'error'
 }
 
 function openOverview(startedAt: string) {

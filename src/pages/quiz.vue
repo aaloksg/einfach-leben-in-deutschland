@@ -1,7 +1,7 @@
 <template>
   <div
     class="d-flex flex-column"
-    style="min-height: 100vh"
+    style="height: 100vh; height: 100dvh"
   >
     <v-toolbar
       :color="toolbarColor"
@@ -33,120 +33,139 @@
       />
     </v-toolbar>
 
-    <v-main class="flex-grow-1">
-      <v-container style="max-width: 700px">
-        <v-chip
-          v-if="isOverview"
-          class="mb-4"
-          color="secondary"
-          variant="flat"
-        >
-          Übersichtsmodus
-        </v-chip>
-
-        <v-chip
-          v-if="isMockTest"
-          class="mb-4 ml-2"
-          color="warning-lighten-1"
-          variant="flat"
-        >
-          Mock-Test
-        </v-chip>
-
-        <v-img
-          v-if="currentEntry.questionImage"
-          class="mb-4 mx-auto"
-          max-width="500"
-          :src="imageUrl"
-        />
-
-        <div class="d-flex align-start mb-1">
-          <div class="text-h6 flex-grow-1">{{ currentEntry.question }}</div>
-
-          <v-btn
-            v-if="!isMockInProgress"
-            icon="mdi-translate"
-            size="small"
-            variant="text"
-            @click="showQuestionTranslation = !showQuestionTranslation"
-          />
-        </div>
-
-        <div
-          v-if="!isMockInProgress"
-          class="d-flex flex-wrap ga-1 mb-3"
-        >
+    <!-- Only this section scrolls; the toolbars above and below stay fixed. -->
+    <div
+      class="flex-grow-1 position-relative"
+      style="min-height: 0"
+    >
+      <div class="h-100 overflow-y-auto">
+        <v-container style="max-width: 700px">
           <v-chip
-            v-for="category in currentEntry.categories"
-            :key="category"
-            :color="QUESTION_CATEGORY_COLORS[category]"
-            label
-            size="x-small"
-            variant="tonal"
+            v-if="isOverview"
+            class="mb-4"
+            color="secondary"
+            variant="flat"
           >
-            {{ de.categories[category] }}
-            <v-tooltip
-              activator="parent"
-              location="bottom"
-              open-on-click
-            >
-              {{ translatedCategory(category) }}
-            </v-tooltip>
+            Übersichtsmodus
           </v-chip>
-        </div>
 
-        <v-alert
-          v-if="showQuestionTranslation && !isMockInProgress"
-          class="mb-4"
-          density="compact"
-          type="info"
-          variant="tonal"
-        >
-          {{ translatedQuestion }}
-        </v-alert>
-
-        <v-radio-group
-          hide-details
-          :model-value="selectedAnswer"
-          @update:model-value="onSelect"
-        >
-          <div
-            v-for="letter in letters"
-            :key="letter"
-            class="mb-1"
+          <v-chip
+            v-if="isMockTest"
+            class="mb-4 ml-2"
+            color="warning-lighten-1"
+            variant="flat"
           >
-            <div
-              class="d-flex align-center pa-2 rounded"
-              :class="optionClass(letter)"
-            >
-              <v-radio
-                :disabled="isOverview"
-                :label="currentEntry.answerOptions[letter].text"
-                :value="letter"
-              />
+            Mock-Test
+          </v-chip>
 
-              <v-btn
-                v-if="!isMockInProgress"
-                icon="mdi-translate"
-                size="small"
-                variant="text"
-                @click="shownAnswerTranslations[letter] = !shownAnswerTranslations[letter]"
-              />
-            </div>
+          <v-img
+            v-if="currentEntry.questionImage"
+            class="mb-4 mx-auto"
+            max-width="500"
+            :src="imageUrl"
+          />
 
-            <v-alert
-              v-if="shownAnswerTranslations[letter] && !isMockInProgress"
-              class="mb-2 ml-8"
-              density="compact"
-              type="info"
+          <div class="d-flex align-start mb-1">
+            <div class="text-h6 flex-grow-1">{{ currentEntry.question }}</div>
+
+            <v-btn
+              v-if="!isMockInProgress"
+              icon="mdi-translate"
+              size="small"
+              variant="text"
+              @click="showQuestionTranslation = !showQuestionTranslation"
+            />
+          </div>
+
+          <div
+            v-if="!isMockInProgress"
+            class="d-flex flex-wrap ga-1 mb-3"
+          >
+            <v-chip
+              v-for="category in currentEntry.categories"
+              :key="category"
+              :color="QUESTION_CATEGORY_COLORS[category]"
+              label
+              size="x-small"
               variant="tonal"
             >
-              {{ translatedAnswer(letter) }}
-            </v-alert>
+              {{ de.categories[category] }}
+              <v-tooltip
+                activator="parent"
+                location="bottom"
+                open-on-click
+              >
+                {{ translatedCategory(category) }}
+              </v-tooltip>
+            </v-chip>
           </div>
-        </v-radio-group>
-      </v-container>
-    </v-main>
+
+          <v-alert
+            v-if="showQuestionTranslation && !isMockInProgress"
+            class="mb-4"
+            density="compact"
+            type="info"
+            variant="tonal"
+          >
+            {{ translatedQuestion }}
+          </v-alert>
+
+          <v-radio-group
+            hide-details
+            :model-value="selectedAnswer"
+            @update:model-value="onSelect"
+          >
+            <div
+              v-for="letter in letters"
+              :key="letter"
+              class="mb-1"
+            >
+              <div
+                class="d-flex align-center pa-2 rounded"
+                :class="optionClass(letter)"
+              >
+                <v-radio
+                  :disabled="isOverview"
+                  :label="currentEntry.answerOptions[letter].text"
+                  :value="letter"
+                />
+
+                <v-btn
+                  v-if="!isMockInProgress"
+                  icon="mdi-translate"
+                  size="small"
+                  variant="text"
+                  @click="shownAnswerTranslations[letter] = !shownAnswerTranslations[letter]"
+                />
+              </div>
+
+              <v-alert
+                v-if="shownAnswerTranslations[letter] && !isMockInProgress"
+                class="mb-2 ml-8"
+                density="compact"
+                type="info"
+                variant="tonal"
+              >
+                {{ translatedAnswer(letter) }}
+              </v-alert>
+            </div>
+          </v-radio-group>
+        </v-container>
+      </div>
+
+      <v-overlay
+        class="align-center justify-center"
+        contained
+        :model-value="isAutoAdvancing"
+        persistent
+      >
+        <v-progress-circular
+          color="warning"
+          indeterminate
+          size="64"
+        />
+      </v-overlay>
+    </div>
 
     <v-toolbar
       v-if="showMockTimerBar"
@@ -265,9 +284,18 @@ const currentQuestionNumber = computed<number>({
 
 const currentEntry = computed(() => questionAnswerKey.questions[currentQuestionNumber.value - 1])
 
-const questionSelectItems = computed(() =>
-  navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${n}`, value: n }))
-)
+const questionSelectItems = computed(() => {
+  if (isMockInProgress.value) {
+    // Show index-based numbering for mock test
+    return navigableQuestionNumbers.value.map((n, index) => ({ label: `Frage ${index + 1}`, value: n }))
+  }
+  if (isMockTest.value && isOverview.value) {
+    // Mock test overview shows both index and actual question number
+    const order = overviewMockReport.value?.questionNumbers ?? []
+    return navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${order.indexOf(n) + 1} (Nr. ${n})`, value: n }))
+  }
+  return navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${n}`, value: n }))
+})
 
 const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
 const canGoPrev = computed(() => currentIndexInNavigable.value > 0)
@@ -283,7 +311,7 @@ function goNext() {
   if (canGoNext.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + 1]
 }
 function goHome() {
-  if (isMockTest.value && !isOverview.value) {
+  if (isMockInProgress.value) {
     store.pauseMockTestTimer()
   }
   router.push('/')
@@ -303,9 +331,32 @@ function onSelect(value: unknown) {
   if (isOverview.value) return
   if (isMockTest.value) {
     store.answerMockQuestion(currentQuestionNumber.value, value as AnswerValue)
+    scheduleAutoAdvance()
     return
   }
   store.answerQuestion(currentQuestionNumber.value, value as AnswerValue)
+}
+
+// Mock test: after answering, show a loader for a moment and then move to the next question.
+const AUTO_ADVANCE_DELAY_MS = 500
+const isAutoAdvancing = ref(false)
+let autoAdvanceTimeout: ReturnType<typeof setTimeout> | undefined
+
+function cancelAutoAdvance() {
+  if (autoAdvanceTimeout) clearTimeout(autoAdvanceTimeout)
+  autoAdvanceTimeout = undefined
+  isAutoAdvancing.value = false
+}
+
+function scheduleAutoAdvance() {
+  cancelAutoAdvance()
+  if (!canGoNext.value) return
+
+  isAutoAdvancing.value = true
+  autoAdvanceTimeout = setTimeout(() => {
+    cancelAutoAdvance()
+    goNext()
+  }, AUTO_ADVANCE_DELAY_MS)
 }
 
 function optionClass(letter: AnswerValue) {
@@ -341,6 +392,7 @@ const showQuestionTranslation = ref(false)
 const shownAnswerTranslations = reactive<Record<AnswerValue, boolean>>({ a: false, b: false, c: false, d: false })
 
 watch(currentQuestionNumber, () => {
+  cancelAutoAdvance()
   showQuestionTranslation.value = false
   for (const letter of letters) shownAnswerTranslations[letter] = false
 })
@@ -412,5 +464,6 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   if (timerInterval) clearInterval(timerInterval)
+  cancelAutoAdvance()
 })
 </script>

@@ -35,7 +35,7 @@
               size="large"
               @click="continueTest"
             >
-              Test fortsetzen
+              Weiterlernen
             </v-btn>
             <v-btn
               block
@@ -65,7 +65,7 @@
                   variant="outlined"
                   @click="confirmStartAfresh"
                 >
-                  Start
+                  Lernen anfangen
                 </v-btn>
               </v-card-text>
             </v-card>

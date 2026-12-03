@@ -4,7 +4,7 @@ import type {
   AnsweredQuestion,
   GermanStateCode,
   LocalStorageLebenStatus,
-  MockTestResult,
+  MockTestResult
 } from '../../types/question-answer-key'
 import questionAnswerKey from '@/data/question-answer-key'
 import { GENERAL_QUESTION_RANGE, STATE_OPTION_ITEMS, STATE_QUESTION_RANGES } from '@/data/state-question-answer-key'
@@ -21,21 +21,21 @@ const MOCK_TEST_STATE_QUESTIONS = 3
 const MOCK_TEST_DURATION_SECONDS = 60 * 60
 const DEFAULT_STATE_CODE: GermanStateCode = 'TH'
 
-function isGermanStateCode (value: unknown): value is GermanStateCode {
+function isGermanStateCode(value: unknown): value is GermanStateCode {
   return STATE_OPTION_ITEMS.some((item) => item.code === value)
 }
 
-function loadSelectedMockState (): GermanStateCode {
+function loadSelectedMockState(): GermanStateCode {
   const raw = localStorage.getItem(MOCK_TEST_STATE_STORAGE_KEY)
   return isGermanStateCode(raw) ? raw : DEFAULT_STATE_CODE
 }
 
-function loadPracticeState (): GermanStateCode {
+function loadPracticeState(): GermanStateCode {
   const raw = localStorage.getItem(PRACTICE_STATE_STORAGE_KEY)
   return isGermanStateCode(raw) ? raw : loadSelectedMockState()
 }
 
-function loadStatus (): LocalStorageLebenStatus {
+function loadStatus(): LocalStorageLebenStatus {
   const raw = localStorage.getItem(STATUS_STORAGE_KEY)
   if (!raw) return { answeredQuestions: [] }
   try {
@@ -47,11 +47,11 @@ function loadStatus (): LocalStorageLebenStatus {
   return { answeredQuestions: [] }
 }
 
-function isAnswerValue (value: unknown): value is AnswerValue {
+function isAnswerValue(value: unknown): value is AnswerValue {
   return value === 'a' || value === 'b' || value === 'c' || value === 'd'
 }
 
-function normalizeMockResult (raw: unknown): MockTestResult | null {
+function normalizeMockResult(raw: unknown): MockTestResult | null {
   if (!raw || typeof raw !== 'object') return null
 
   const candidate = raw as Partial<MockTestResult>
@@ -86,11 +86,11 @@ function normalizeMockResult (raw: unknown): MockTestResult | null {
     isInProgress,
     isComplete,
     remainingSeconds,
-    timerEndsAt,
+    timerEndsAt
   }
 }
 
-function loadMockTestResults (): MockTestResult[] {
+function loadMockTestResults(): MockTestResult[] {
   const raw = localStorage.getItem(MOCK_TEST_RESULTS_STORAGE_KEY)
   if (!raw) return []
 
@@ -109,11 +109,11 @@ function loadMockTestResults (): MockTestResult[] {
   }
 }
 
-function shuffleNumbers (values: number[]): number[] {
+const shuffleArray = <T>(values: T[]): T[] => {
   const copy = [...values]
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
-      ;[copy[i], copy[j]] = [copy[j], copy[i]]
+    ;[copy[i], copy[j]] = [copy[j], copy[i]]
   }
   return copy
 }
@@ -127,11 +127,11 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
     // State whose questions are used in practice mode; only changes when a new test is started.
     practiceState: loadPracticeState() as GermanStateCode,
     // State currently chosen in the dropdown; not persisted until a new test is started.
-    selectedState: loadPracticeState() as GermanStateCode,
+    selectedState: loadPracticeState() as GermanStateCode
   }),
 
   getters: {
-    practiceQuestionNumbers (state): number[] {
+    practiceQuestionNumbers(state): number[] {
       const stateRange = STATE_QUESTION_RANGES[state.practiceState]
       const numbers: number[] = []
       for (let i = GENERAL_QUESTION_RANGE.start; i <= GENERAL_QUESTION_RANGE.end; i++) numbers.push(i)
@@ -139,58 +139,58 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       return numbers
     },
 
-    totalQuestions (): number {
+    totalQuestions(): number {
       return this.practiceQuestionNumbers.length
     },
 
-    practiceStateName (state): string {
+    practiceStateName(state): string {
       return STATE_QUESTION_RANGES[state.practiceState].stateName
     },
 
     stateOptions: () => STATE_OPTION_ITEMS,
 
-    answeredMap (state): Map<number, AnswerValue> {
+    answeredMap(state): Map<number, AnswerValue> {
       return new Map(state.answeredQuestions.map((a) => [a.questionNumber, a.answer]))
     },
 
-    answeredQuestionNumbers (state): number[] {
+    answeredQuestionNumbers(state): number[] {
       return [...state.answeredQuestions.map((a) => a.questionNumber)].sort((a, b) => a - b)
     },
 
-    correctCount (state): number {
+    correctCount(state): number {
       return state.answeredQuestions.filter((a) => {
         const entry = questionAnswerKey.questions[a.questionNumber - 1]
         return entry?.answer === a.answer
       }).length
     },
 
-    wrongCount (): number {
+    wrongCount(): number {
       return this.answeredQuestions.length - this.correctCount
     },
 
-    hasProgress (state): boolean {
+    hasProgress(state): boolean {
       return state.answeredQuestions.length > 0
     },
 
-    activeMockTest (state): MockTestResult | undefined {
+    activeMockTest(state): MockTestResult | undefined {
       return state.mockTestResults.find((result) => result.isInProgress)
     },
 
-    hasMockTestInProgress (): boolean {
+    hasMockTestInProgress(): boolean {
       return Boolean(this.activeMockTest)
     },
 
-    mockTestReports (state): MockTestResult[] {
+    mockTestReports(state): MockTestResult[] {
       return [...state.mockTestResults].sort((a, b) => b.startedAt.localeCompare(a.startedAt))
     },
 
-    selectedMockStateName (state): string {
+    selectedMockStateName(state): string {
       return STATE_QUESTION_RANGES[state.selectedMockState].stateName
-    },
+    }
   },
 
   actions: {
-    answerQuestion (questionNumber: number, answer: AnswerValue) {
+    answerQuestion(questionNumber: number, answer: AnswerValue) {
       const existing = this.answeredQuestions.find((a) => a.questionNumber === questionNumber)
       if (existing) {
         existing.answer = answer
@@ -200,46 +200,46 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       this.persist()
     },
 
-    isAnswered (questionNumber: number): boolean {
+    isAnswered(questionNumber: number): boolean {
       return this.answeredMap.has(questionNumber)
     },
 
-    getAnswer (questionNumber: number): AnswerValue | undefined {
+    getAnswer(questionNumber: number): AnswerValue | undefined {
       return this.answeredMap.get(questionNumber)
     },
 
-    firstUnansweredQuestionNumber (): number {
+    firstUnansweredQuestionNumber(): number {
       const answered = this.answeredMap
       const numbers = this.practiceQuestionNumbers
       return numbers.find((n) => !answered.has(n)) ?? numbers[0] ?? GENERAL_QUESTION_RANGE.start
     },
 
-    setTargetLanguage (language: string) {
+    setTargetLanguage(language: string) {
       this.targetLanguage = language
       localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
     },
 
-    startAfresh () {
+    startAfresh() {
       this.answeredQuestions = []
       this.persist()
       this.applySelectedState()
     },
 
-    setSelectedState (stateCode: GermanStateCode) {
+    setSelectedState(stateCode: GermanStateCode) {
       this.selectedState = stateCode
     },
 
-    applySelectedState () {
+    applySelectedState() {
       this.practiceState = this.selectedState
       localStorage.setItem(PRACTICE_STATE_STORAGE_KEY, this.selectedState)
     },
 
-    setSelectedMockState (stateCode: GermanStateCode) {
+    setSelectedMockState(stateCode: GermanStateCode) {
       this.selectedMockState = stateCode
       localStorage.setItem(MOCK_TEST_STATE_STORAGE_KEY, stateCode)
     },
 
-    questionNumbersForRange (start: number, end: number): number[] {
+    questionNumbersForRange(start: number, end: number): number[] {
       const result: number[] = []
       for (let i = start; i <= end; i++) {
         result.push(i)
@@ -247,7 +247,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       return result
     },
 
-    pickMockQuestionNumbers (total = MOCK_TEST_TOTAL_QUESTIONS): number[] {
+    pickMockQuestionNumbers(total = MOCK_TEST_TOTAL_QUESTIONS): number[] {
       const generalPool = this.questionNumbersForRange(GENERAL_QUESTION_RANGE.start, GENERAL_QUESTION_RANGE.end)
       const stateRange = STATE_QUESTION_RANGES[this.selectedMockState]
       const statePool = this.questionNumbersForRange(stateRange.start, stateRange.end).filter((questionNumber) => {
@@ -255,20 +255,25 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
         return entry?.answer !== null
       })
 
-      const selectedStateQuestions = shuffleNumbers(statePool).slice(0, Math.min(MOCK_TEST_STATE_QUESTIONS, total))
-      const requiredGeneral = Math.max(0, Math.min(total, MOCK_TEST_GENERAL_QUESTIONS + (MOCK_TEST_STATE_QUESTIONS - selectedStateQuestions.length)))
-      const selectedGeneralQuestions = shuffleNumbers(generalPool).slice(0, requiredGeneral)
+      const selectedStateQuestions = shuffleArray(statePool).slice(0, Math.min(MOCK_TEST_STATE_QUESTIONS, total))
+      const requiredGeneral = Math.max(
+        0,
+        Math.min(total, MOCK_TEST_GENERAL_QUESTIONS + (MOCK_TEST_STATE_QUESTIONS - selectedStateQuestions.length))
+      )
+      const selectedGeneralQuestions = shuffleArray(generalPool).slice(0, requiredGeneral)
 
       const selected = [...selectedGeneralQuestions, ...selectedStateQuestions]
-      if (selected.length >= total) return selected.slice(0, total).sort((a, b) => a - b)
+      if (selected.length >= total) {
+        return shuffleArray(selected.slice(0, total))
+      }
 
       const missing = total - selected.length
       const remainingGeneral = generalPool.filter((number) => !selectedGeneralQuestions.includes(number))
-      const topUp = shuffleNumbers(remainingGeneral).slice(0, missing)
-      return [...selected, ...topUp].sort((a, b) => a - b)
+      const topUp = shuffleArray(remainingGeneral).slice(0, missing)
+      return shuffleArray([...selected, ...topUp])
     },
 
-    startNewMockTest (): MockTestResult {
+    startNewMockTest(): MockTestResult {
       const current = this.activeMockTest
       if (current) {
         current.timerEndsAt = null
@@ -284,7 +289,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
         isInProgress: true,
         isComplete: false,
         remainingSeconds: MOCK_TEST_DURATION_SECONDS,
-        timerEndsAt: Date.now() + MOCK_TEST_DURATION_SECONDS * 1000,
+        timerEndsAt: Date.now() + MOCK_TEST_DURATION_SECONDS * 1000
       }
 
       this.mockTestResults.unshift(next)
@@ -292,7 +297,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       return next
     },
 
-    pauseMockTestTimer () {
+    pauseMockTestTimer() {
       const test = this.activeMockTest
       if (!test || test.timerEndsAt === null) return
 
@@ -302,7 +307,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       this.persistMockTests()
     },
 
-    resumeMockTestTimer () {
+    resumeMockTestTimer() {
       const test = this.activeMockTest
       if (!test || test.timerEndsAt !== null || !test.isInProgress) return
 
@@ -315,7 +320,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       this.persistMockTests()
     },
 
-    syncMockTestTimer () {
+    syncMockTestTimer() {
       const test = this.activeMockTest
       if (!test || test.timerEndsAt === null) return
 
@@ -328,7 +333,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       }
     },
 
-    finishMockTest (isComplete: boolean) {
+    finishMockTest(isComplete: boolean) {
       const test = this.activeMockTest
       if (!test) return
 
@@ -339,7 +344,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       this.persistMockTests()
     },
 
-    answerMockQuestion (questionNumber: number, answer: AnswerValue) {
+    answerMockQuestion(questionNumber: number, answer: AnswerValue) {
       const test = this.activeMockTest
       if (!test || !test.questionNumbers.includes(questionNumber)) return
 
@@ -352,7 +357,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       this.persistMockTests()
     },
 
-    getMockAnswer (questionNumber: number, reportStartedAt?: string): AnswerValue | undefined {
+    getMockAnswer(questionNumber: number, reportStartedAt?: string): AnswerValue | undefined {
       const target = reportStartedAt
         ? this.mockTestResults.find((result) => result.startedAt === reportStartedAt)
         : this.activeMockTest
@@ -360,7 +365,7 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       return target?.results.answeredQuestions.find((a) => a.questionNumber === questionNumber)?.answer
     },
 
-    firstUnansweredMockQuestionNumber (): number {
+    firstUnansweredMockQuestionNumber(): number {
       const test = this.activeMockTest
       if (!test) return 1
 
@@ -371,17 +376,17 @@ export const useLebenStatusStore = defineStore('lebenStatus', {
       return test.questionNumbers[0] ?? 1
     },
 
-    getMockReport (startedAt: string): MockTestResult | undefined {
+    getMockReport(startedAt: string): MockTestResult | undefined {
       return this.mockTestResults.find((result) => result.startedAt === startedAt)
     },
 
-    persist () {
+    persist() {
       const status: LocalStorageLebenStatus = { answeredQuestions: this.answeredQuestions }
       localStorage.setItem(STATUS_STORAGE_KEY, JSON.stringify(status))
     },
 
-    persistMockTests () {
+    persistMockTests() {
       localStorage.setItem(MOCK_TEST_RESULTS_STORAGE_KEY, JSON.stringify(this.mockTestResults))
-    },
-  },
+    }
+  }
 })
