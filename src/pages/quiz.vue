@@ -230,11 +230,12 @@ import questionAnswerKey from '@/data/question-answer-key'
 import { QUESTION_CATEGORY_COLORS } from '@/data/question-categories'
 import de from '@/locales/de'
 import en from '@/locales/en'
+import ru from '@/locales/ru'
 import { useLebenStatusStore } from '@/stores/leben-status'
 
 const letters: AnswerValue[] = ['a', 'b', 'c', 'd']
 
-const localeMessages: Record<string, typeof de> = { de, en }
+const localeMessages: Record<string, typeof de> = { de, en, ru }
 
 const route = useRoute()
 const router = useRouter()

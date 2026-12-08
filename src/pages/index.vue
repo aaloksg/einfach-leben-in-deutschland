@@ -209,7 +209,10 @@ const store = useLebenStatusStore()
 const confirmDialog = ref(false)
 const appVersion = __APP_VERSION__
 
-const languageOptions = [{ label: 'Englisch', value: 'en' }]
+const languageOptions = [
+  { label: 'Englisch', value: 'en' },
+  { label: 'Russisch', value: 'ru' }
+]
 
 const targetLanguage = computed({
   get: () => store.targetLanguage,
