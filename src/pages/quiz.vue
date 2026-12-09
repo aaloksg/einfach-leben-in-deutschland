@@ -23,13 +23,16 @@
         @click="goPrev(1)"
       />
 
-      <v-select
+      <v-autocomplete
+        ref="questionAutocomplete"
         v-model="currentQuestionNumber"
         density="compact"
         hide-details
         item-title="label"
         item-value="value"
         :items="questionSelectItems"
+        @click="selectQuestionText"
+        @update:model-value="blurQuestionAutocomplete"
         style="max-width: 240px"
         variant="solo-filled"
       />
@@ -283,6 +286,7 @@ import de from '@/locales/de'
 import en from '@/locales/en'
 import ru from '@/locales/ru'
 import { useLebenStatusStore } from '@/stores/leben-status'
+import type { VAutocomplete } from 'vuetify/components'
 
 const letters: AnswerValue[] = ['a', 'b', 'c', 'd']
 
@@ -291,6 +295,7 @@ const localeMessages: Record<string, typeof de> = { de, en, ru }
 const route = useRoute()
 const router = useRouter()
 const store = useLebenStatusStore()
+const questionAutocomplete = ref<InstanceType<typeof VAutocomplete> | null>(null)
 let timerInterval: ReturnType<typeof setInterval> | undefined
 
 const isOverview = computed(() => route.query.mode === 'overview')
@@ -348,6 +353,22 @@ const questionSelectItems = computed(() => {
   }
   return navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${n}`, value: n }))
 })
+
+const selectQuestionText = (event: MouseEvent) => {
+  const { controlRef } = questionAutocomplete.value || {}
+  if (controlRef instanceof HTMLInputElement) {
+    controlRef.select()
+    return
+  }
+
+  if (event.target instanceof HTMLInputElement) {
+    event.target.select()
+  }
+}
+
+const blurQuestionAutocomplete = () => {
+  setTimeout(() => questionAutocomplete.value?.controlRef?.blur?.())
+}
 
 const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
 function canGoPrev(n) {
