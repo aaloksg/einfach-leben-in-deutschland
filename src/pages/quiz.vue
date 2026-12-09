@@ -7,10 +7,20 @@
       :color="toolbarColor"
       density="comfortable"
     >
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev(100)" -->
+      <!--   icon="mdi-chevron-triple-left" -->
+      <!--   @click="goPrev(100)" -->
+      <!-- /> -->
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev(20)" -->
+      <!--   icon="mdi-chevron-double-left" -->
+      <!--   @click="goPrev(20)" -->
+      <!-- /> -->
       <v-btn
-        :disabled="!canGoPrev"
+        :disabled="!canGoPrev(1)"
         icon="mdi-chevron-left"
-        @click="goPrev"
+        @click="goPrev(1)"
       />
 
       <v-select
@@ -27,10 +37,20 @@
       <v-spacer />
 
       <v-btn
-        :disabled="!canGoNext"
+        :disabled="!canGoNext(1)"
         icon="mdi-chevron-right"
-        @click="goNext"
+        @click="goNext(1)"
       />
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(20)" -->
+      <!--   icon="mdi-chevron-double-right" -->
+      <!--   @click="goNext(20)" -->
+      <!-- /> -->
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(100)" -->
+      <!--   icon="mdi-chevron-triple-right" -->
+      <!--   @click="goNext(100)" -->
+      <!-- /> -->
     </v-toolbar>
 
     <!-- Only this section scrolls; the toolbars above and below stay fixed. -->
@@ -196,13 +216,28 @@
       </div>
     </v-toolbar>
     <v-toolbar density="comfortable">
-      <v-btn
-        :disabled="!canGoPrev"
-        @click="goPrev"
-      >
-        Zurück
-      </v-btn>
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev" -->
+      <!--   @click="goPrev" -->
+      <!-- > -->
+      <!--   Zurück -->
+      <!-- </v-btn> -->
 
+      <v-btn
+        :disabled="!canGoPrev(100)"
+        icon="mdi-chevron-triple-left"
+        @click="goPrev(100)"
+      />
+      <v-btn
+        :disabled="!canGoPrev(20)"
+        icon="mdi-chevron-double-left"
+        @click="goPrev(20)"
+      />
+      <v-btn
+        :disabled="!canGoPrev(1)"
+        icon="mdi-chevron-left"
+        @click="goPrev(1)"
+      />
       <v-spacer />
 
       <v-btn
@@ -212,12 +247,28 @@
 
       <v-spacer />
 
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(1)" -->
+      <!--   @click="goNext(1)" -->
+      <!-- > -->
+      <!--   Weiter -->
+      <!-- </v-btn> -->
+
       <v-btn
-        :disabled="!canGoNext"
-        @click="goNext"
-      >
-        Weiter
-      </v-btn>
+        :disabled="!canGoNext(1)"
+        icon="mdi-chevron-right"
+        @click="goNext(1)"
+      />
+      <v-btn
+        :disabled="!canGoNext(20)"
+        icon="mdi-chevron-double-right"
+        @click="goNext(20)"
+      />
+      <v-btn
+        :disabled="!canGoNext(100)"
+        icon="mdi-chevron-triple-right"
+        @click="goNext(100)"
+      />
     </v-toolbar>
   </div>
 </template>
@@ -299,17 +350,17 @@ const questionSelectItems = computed(() => {
 })
 
 const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
-const canGoPrev = computed(() => currentIndexInNavigable.value > 0)
-const canGoNext = computed(
-  () =>
-    currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - 1
-)
-
-function goPrev() {
-  if (canGoPrev.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - 1]
+function canGoPrev(n) {
+  return currentIndexInNavigable.value -n >= 0;
+} 
+function canGoNext(n) {
+  return currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - n;
+} 
+function goPrev(n) {
+  if (canGoPrev(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - n]
 }
-function goNext() {
-  if (canGoNext.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + 1]
+function goNext(n) {
+  if (canGoNext(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + n]
 }
 function goHome() {
   if (isMockInProgress.value) {
