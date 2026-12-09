@@ -371,16 +371,16 @@ const blurQuestionAutocomplete = () => {
 }
 
 const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
-function canGoPrev(n) {
+function canGoPrev(n: number) {
   return currentIndexInNavigable.value -n >= 0;
 } 
-function canGoNext(n) {
+function canGoNext(n: number) {
   return currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - n;
 } 
-function goPrev(n) {
+function goPrev(n: number) {
   if (canGoPrev(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - n]
 }
-function goNext(n) {
+function goNext(n: number) {
   if (canGoNext(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + n]
 }
 function goHome() {
@@ -423,12 +423,12 @@ function cancelAutoAdvance() {
 
 function scheduleAutoAdvance() {
   cancelAutoAdvance()
-  if (!canGoNext.value) return
+  if (!canGoNext(1)) return
 
   isAutoAdvancing.value = true
   autoAdvanceTimeout = setTimeout(() => {
     cancelAutoAdvance()
-    goNext()
+    goNext(1)
   }, AUTO_ADVANCE_DELAY_MS)
 }
 
