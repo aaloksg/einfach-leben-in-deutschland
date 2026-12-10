@@ -7,10 +7,20 @@
       :color="toolbarColor"
       density="comfortable"
     >
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev(100)" -->
+      <!--   icon="mdi-chevron-triple-left" -->
+      <!--   @click="goPrev(100)" -->
+      <!-- /> -->
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev(20)" -->
+      <!--   icon="mdi-chevron-double-left" -->
+      <!--   @click="goPrev(20)" -->
+      <!-- /> -->
       <v-btn
-        :disabled="!canGoPrev"
+        :disabled="!canGoPrev(1)"
         icon="mdi-chevron-left"
-        @click="goPrev"
+        @click="goPrev(1)"
       />
 
       <v-autocomplete
@@ -30,10 +40,20 @@
       <v-spacer />
 
       <v-btn
-        :disabled="!canGoNext"
+        :disabled="!canGoNext(1)"
         icon="mdi-chevron-right"
-        @click="goNext"
+        @click="goNext(1)"
       />
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(20)" -->
+      <!--   icon="mdi-chevron-double-right" -->
+      <!--   @click="goNext(20)" -->
+      <!-- /> -->
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(100)" -->
+      <!--   icon="mdi-chevron-triple-right" -->
+      <!--   @click="goNext(100)" -->
+      <!-- /> -->
     </v-toolbar>
 
     <!-- Only this section scrolls; the toolbars above and below stay fixed. -->
@@ -199,13 +219,41 @@
       </div>
     </v-toolbar>
     <v-toolbar density="comfortable">
-      <v-btn
-        :disabled="!canGoPrev"
-        @click="goPrev"
-      >
-        Zurück
-      </v-btn>
+      <div class="d-flex justify-center w-100">
+        <v-btn 
+          v-for="number in visibleQuestionNumbers"
+          style="min-width: 32px; padding-inline: 6px;"
+          :variant="number === currentQuestionNumber ? 'flat' : 'text'"
+          :color="number === currentQuestionNumber ? 'primary' : undefined"
+          @click="currentQuestionNumber = number"
+        >
+          {{ number }}
+        </v-btn>
+      </div>
+    </v-toolbar>
+    <v-toolbar density="comfortable">
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoPrev" -->
+      <!--   @click="goPrev" -->
+      <!-- > -->
+      <!--   Zurück -->
+      <!-- </v-btn> -->
 
+      <v-btn
+        :disabled="!canGoPrev(100)"
+        icon="mdi-chevron-triple-left"
+        @click="goPrev(100)"
+      />
+      <v-btn
+        :disabled="!canGoPrev(20)"
+        icon="mdi-chevron-double-left"
+        @click="goPrev(20)"
+      />
+      <v-btn
+        :disabled="!canGoPrev(1)"
+        icon="mdi-chevron-left"
+        @click="goPrev(1)"
+      />
       <v-spacer />
 
       <v-btn
@@ -215,12 +263,28 @@
 
       <v-spacer />
 
+      <!-- <v-btn -->
+      <!--   :disabled="!canGoNext(1)" -->
+      <!--   @click="goNext(1)" -->
+      <!-- > -->
+      <!--   Weiter -->
+      <!-- </v-btn> -->
+
       <v-btn
-        :disabled="!canGoNext"
-        @click="goNext"
-      >
-        Weiter
-      </v-btn>
+        :disabled="!canGoNext(1)"
+        icon="mdi-chevron-right"
+        @click="goNext(1)"
+      />
+      <v-btn
+        :disabled="!canGoNext(20)"
+        icon="mdi-chevron-double-right"
+        @click="goNext(20)"
+      />
+      <v-btn
+        :disabled="!canGoNext(100)"
+        icon="mdi-chevron-triple-right"
+        @click="goNext(100)"
+      />
     </v-toolbar>
   </div>
 </template>
@@ -319,18 +383,31 @@ const blurQuestionAutocomplete = () => {
   setTimeout(() => questionAutocomplete.value?.controlRef?.blur?.())
 }
 
-const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
-const canGoPrev = computed(() => currentIndexInNavigable.value > 0)
-const canGoNext = computed(
-  () =>
-    currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - 1
-)
+const pagesAround = 5
 
-function goPrev() {
-  if (canGoPrev.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - 1]
+const visibleQuestionNumbers = computed(() => {
+  const index = currentIndexInNavigable.value
+  if (index < 0) {
+    return []
+  } else {
+    const start = Math.max(0, index - pagesAround)
+    const end = Math.min(navigableQuestionNumbers.value.length, index + pagesAround + 1)
+    return navigableQuestionNumbers.value.slice(start, end)
+  }
+})
+
+const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
+function canGoPrev(n: number) {
+  return currentIndexInNavigable.value -n >= 0;
+} 
+function canGoNext(n: number) {
+  return currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - n;
+} 
+function goPrev(n: number) {
+  if (canGoPrev(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - n]
 }
-function goNext() {
-  if (canGoNext.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + 1]
+function goNext(n: number) {
+  if (canGoNext(n)) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + n]
 }
 function goHome() {
   if (isMockInProgress.value) {
@@ -372,12 +449,12 @@ function cancelAutoAdvance() {
 
 function scheduleAutoAdvance() {
   cancelAutoAdvance()
-  if (!canGoNext.value) return
+  if (!canGoNext(1)) return
 
   isAutoAdvancing.value = true
   autoAdvanceTimeout = setTimeout(() => {
     cancelAutoAdvance()
-    goNext()
+    goNext(1)
   }, AUTO_ADVANCE_DELAY_MS)
 }
 
