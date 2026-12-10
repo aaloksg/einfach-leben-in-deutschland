@@ -219,6 +219,19 @@
       </div>
     </v-toolbar>
     <v-toolbar density="comfortable">
+      <div class="d-flex justify-center w-100">
+        <v-btn 
+          v-for="number in visibleQuestionNumbers"
+          style="min-width: 32px; padding-inline: 6px;"
+          :variant="number === currentQuestionNumber ? 'flat' : 'text'"
+          :color="number === currentQuestionNumber ? 'primary' : undefined"
+          @click="currentQuestionNumber = number"
+        >
+          {{ number }}
+        </v-btn>
+      </div>
+    </v-toolbar>
+    <v-toolbar density="comfortable">
       <!-- <v-btn -->
       <!--   :disabled="!canGoPrev" -->
       <!--   @click="goPrev" -->
@@ -369,6 +382,19 @@ const selectQuestionText = (event: MouseEvent) => {
 const blurQuestionAutocomplete = () => {
   setTimeout(() => questionAutocomplete.value?.controlRef?.blur?.())
 }
+
+const pagesAround = 5
+
+const visibleQuestionNumbers = computed(() => {
+  const index = currentIndexInNavigable.value
+  if (index < 0) {
+    return []
+  } else {
+    const start = Math.max(0, index - pagesAround)
+    const end = Math.min(navigableQuestionNumbers.value.length, index + pagesAround + 1)
+    return navigableQuestionNumbers.value.slice(start, end)
+  }
+})
 
 const currentIndexInNavigable = computed(() => navigableQuestionNumbers.value.indexOf(currentQuestionNumber.value))
 function canGoPrev(n: number) {
