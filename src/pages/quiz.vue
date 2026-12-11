@@ -34,6 +34,7 @@
       <v-autocomplete
         ref="questionAutocomplete"
         v-model="currentQuestionNumber"
+        label="Frage"
         density="compact"
         hide-details
         item-title="label"
@@ -357,14 +358,14 @@ const currentEntry = computed(() => questionAnswerKey.questions[currentQuestionN
 const questionSelectItems = computed(() => {
   if (isMockInProgress.value) {
     // Show index-based numbering for mock test
-    return navigableQuestionNumbers.value.map((n, index) => ({ label: `Frage ${index + 1}`, value: n }))
+    return navigableQuestionNumbers.value.map((n, index) => ({ label: index + 1, value: n }))
   }
   if (isMockTest.value && isOverview.value) {
     // Mock test overview shows both index and actual question number
     const order = overviewMockReport.value?.questionNumbers ?? []
-    return navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${order.indexOf(n) + 1} (Nr. ${n})`, value: n }))
+    return navigableQuestionNumbers.value.map((n) => ({ label: `${order.indexOf(n) + 1} (Nr. ${n})`, value: n }))
   }
-  return navigableQuestionNumbers.value.map((n) => ({ label: `Frage ${n}`, value: n }))
+  return navigableQuestionNumbers.value.map((n) => ({ label: n, value: n }))
 })
 
 const selectQuestionText = (event: MouseEvent) => {
