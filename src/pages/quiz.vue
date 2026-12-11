@@ -7,11 +7,29 @@
       :color="toolbarColor"
       density="comfortable"
     >
-      <v-btn
-        :disabled="!canGoPrev"
-        icon="mdi-chevron-left"
-        @click="goPrev"
-      />
+      <div class="d-flex items-center ga-1">
+        <v-btn
+          v-if="!isMockTest"
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-triple-left"
+          size="small"
+          @click="() => goPrev(100)"
+        />
+        <v-btn
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-double-left"
+          size="small"
+          @click="() => goPrev(20)"
+        />
+        <v-btn
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-left"
+          size="small"
+          @click="goPrev"
+        />
+      </div>
+
+      <v-spacer />
 
       <v-autocomplete
         ref="questionAutocomplete"
@@ -29,11 +47,27 @@
 
       <v-spacer />
 
-      <v-btn
-        :disabled="!canGoNext"
-        icon="mdi-chevron-right"
-        @click="goNext"
-      />
+      <div class="d-flex items-center ga-1">
+        <v-btn
+          :disabled="!canGoNext"
+          icon="mdi-chevron-right"
+          size="small"
+          @click="goNext"
+        />
+        <v-btn
+          :disabled="!canGoNext"
+          icon="mdi-chevron-double-right"
+          size="small"
+          @click="() => goNext(20)"
+        />
+        <v-btn
+          v-if="!isMockTest"
+          :disabled="!canGoNext"
+          icon="mdi-chevron-triple-right"
+          size="small"
+          @click="() => goNext(100)"
+        />
+      </div>
     </v-toolbar>
 
     <!-- Only this section scrolls; the toolbars above and below stay fixed. -->
@@ -199,12 +233,27 @@
       </div>
     </v-toolbar>
     <v-toolbar density="comfortable">
-      <v-btn
-        :disabled="!canGoPrev"
-        @click="goPrev"
-      >
-        Zurück
-      </v-btn>
+      <div class="d-flex items-center ga-1">
+        <v-btn
+          v-if="!isMockTest"
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-triple-left"
+          size="small"
+          @click="() => goPrev(100)"
+        />
+        <v-btn
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-double-left"
+          size="small"
+          @click="() => goPrev(20)"
+        />
+        <v-btn
+          :disabled="!canGoPrev"
+          icon="mdi-chevron-left"
+          size="small"
+          @click="goPrev"
+        />
+      </div>
 
       <v-spacer />
 
@@ -215,12 +264,27 @@
 
       <v-spacer />
 
-      <v-btn
-        :disabled="!canGoNext"
-        @click="goNext"
-      >
-        Weiter
-      </v-btn>
+      <div class="d-flex items-center ga-1">
+        <v-btn
+          :disabled="!canGoNext"
+          icon="mdi-chevron-right"
+          size="small"
+          @click="goNext"
+        />
+        <v-btn
+          :disabled="!canGoNext"
+          icon="mdi-chevron-double-right"
+          size="small"
+          @click="() => goNext(20)"
+        />
+        <v-btn
+          v-if="!isMockTest"
+          :disabled="!canGoNext"
+          icon="mdi-chevron-triple-right"
+          size="small"
+          @click="() => goNext(100)"
+        />
+      </div>
     </v-toolbar>
   </div>
 </template>
@@ -326,11 +390,17 @@ const canGoNext = computed(
     currentIndexInNavigable.value !== -1 && currentIndexInNavigable.value < navigableQuestionNumbers.value.length - 1
 )
 
-function goPrev() {
-  if (canGoPrev.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value - 1]
+const goPrev = (count = 1) => {
+  if (canGoPrev.value) {
+    const newIndex = Math.max(currentIndexInNavigable.value - count, 0)
+    currentQuestionNumber.value = navigableQuestionNumbers.value[newIndex]
+  }
 }
-function goNext() {
-  if (canGoNext.value) currentQuestionNumber.value = navigableQuestionNumbers.value[currentIndexInNavigable.value + 1]
+const goNext = (count = 1) => {
+  if (canGoNext.value) {
+    const newIndex = Math.min(currentIndexInNavigable.value + count, navigableQuestionNumbers.value.length - 1)
+    currentQuestionNumber.value = navigableQuestionNumbers.value[newIndex]
+  }
 }
 function goHome() {
   if (isMockInProgress.value) {
