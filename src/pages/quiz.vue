@@ -25,7 +25,7 @@
           :disabled="!canGoPrev"
           icon="mdi-chevron-left"
           size="small"
-          @click="goPrev"
+          @click="() => goPrev()"
         />
       </div>
 
@@ -53,7 +53,7 @@
           :disabled="!canGoNext"
           icon="mdi-chevron-right"
           size="small"
-          @click="goNext"
+          @click="() => goNext()"
         />
         <v-btn
           :disabled="!canGoNext"
@@ -252,7 +252,7 @@
           :disabled="!canGoPrev"
           icon="mdi-chevron-left"
           size="small"
-          @click="goPrev"
+          @click="() => goPrev()"
         />
       </div>
 
@@ -270,7 +270,7 @@
           :disabled="!canGoNext"
           icon="mdi-chevron-right"
           size="small"
-          @click="goNext"
+          @click="() => goNext()"
         />
         <v-btn
           :disabled="!canGoNext"
